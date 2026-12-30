@@ -1,5 +1,6 @@
 extends Node
 
+const BlueprintCodec := preload("res://scripts/blueprint/blueprint_json.gd")
 const BlueprintModel := preload("res://scripts/blueprint/blueprint.gd")
 const SAVE_DIRECTORY := "user://blueprints"
 const PREBUILT_DIRECTORY := "res://data/blueprints"
@@ -16,7 +17,7 @@ func save_blueprint(blueprint: Blueprint) -> Error:
 	var file := FileAccess.open(_user_path(blueprint.id), FileAccess.WRITE)
 	if file == null:
 		return FileAccess.get_open_error()
-	file.store_string(JSON.stringify(blueprint.to_dictionary(), "\t"))
+	file.store_string(BlueprintCodec.stringify(blueprint.to_dictionary()))
 	return OK
 
 func load_blueprint(blueprint_id: String) -> Blueprint:
@@ -56,8 +57,8 @@ func _read_blueprint(path: String) -> Blueprint:
 	if not FileAccess.file_exists(path):
 		return null
 	var file := FileAccess.open(path, FileAccess.READ)
-	var json := JSON.new()
-	if json.parse(file.get_as_text()) != OK:
+	var parsed: Variant = BlueprintCodec.parse(file.get_as_text())
+	if not parsed is Dictionary:
 		push_error("Unable to parse blueprint: %s" % path)
 		return null
-	return BlueprintModel.from_dictionary(json.data) if json.data is Dictionary else null
+	return BlueprintModel.from_dictionary(parsed)

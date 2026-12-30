@@ -85,7 +85,7 @@ static func from_dictionary(value: Dictionary) -> Blueprint:
 	var blueprint := Blueprint.new(str(normalized.id), str(normalized.name))
 	blueprint.version = CURRENT_VERSION
 	blueprint.is_prebuilt = bool(normalized.get("is_prebuilt", false))
-	blueprint.parts = normalized.parts.duplicate(true)
+	blueprint.parts.assign(normalized.parts.duplicate(true))
 
 	var calculated_hash := blueprint.calculate_integrity_hash()
 	if source_version == CURRENT_VERSION:
