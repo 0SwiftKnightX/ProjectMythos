@@ -9,18 +9,23 @@ permissions:
   contents: read
 jobs:
   bootstrap:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     timeout-minutes: 30
+    env:
+      MYTHOS_TOOL_ROOT: ${{ runner.temp }}/mythos-tools
     steps:
       - uses: actions/checkout@v4
-      - name: Install and verify toolchain
+      - name: Install and verify analysis tools
         shell: bash
         run: |
           set -o pipefail
           bash tools/bootstrap-quirk.sh 2>&1 | tee toolchain.log
-      - name: Upload verification log
+      - name: Upload verification logs and installed-version manifests
         if: always()
         uses: actions/upload-artifact@v4
         with:
-          name: quirk-toolchain-log
-          path: toolchain.log
+          name: quirk-toolchain-evidence
+          path: |
+            toolchain.log
+            ${{ runner.temp }}/mythos-tools/manifests/
+          if-no-files-found: error

@@ -13,7 +13,7 @@ func create_part(part_id: String, properties: Dictionary = {}) -> ConstructionPa
 	if scene == null or not scene is PackedScene:
 		push_error("Invalid scene configuration for part type: %s" % part_id)
 		return null
-	var part := scene.instantiate()
+	var part: Node = scene.instantiate()
 	if not part is ConstructionPart:
 		push_error("Registered scene does not instantiate ConstructionPart: %s" % part_id)
 		return null

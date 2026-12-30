@@ -13,7 +13,7 @@ var parts: Array[Dictionary] = []
 var is_prebuilt := false
 var integrity_hash := ""
 
-func _init__(blueprint_id := "", blueprint_name := "Untitled") -> void:
+func _init(blueprint_id := "", blueprint_name := "Untitled") -> void:
 	id = blueprint_id if not blueprint_id.is_empty() else "%s_%s" % [Time.get_unix_time_from_system(), randi()]
 	display_name = blueprint_name
 
@@ -73,7 +73,7 @@ static func from_dictionary(value: Dictionary) -> Blueprint:
 		push_error("Unsupported Blueprint format version: %s" % source_version)
 		return null
 
-	var normalized := value.duplicate(true)
+	var normalized: Variant = value.duplicate(true)
 	if source_version == LEGACY_VERSION:
 		normalized = _migrate_v1(normalized)
 		if normalized == null:
@@ -93,14 +93,14 @@ static func from_dictionary(value: Dictionary) -> Blueprint:
 		if stored_hash.is_empty() or stored_hash.to_lower() != calculated_hash:
 			push_error("Blueprint integrity hash mismatch")
 			return null
-	blueprint.integrity_hash = stored_hash.to_lower()
+		blueprint.integrity_hash = stored_hash.to_lower()
 	else:
 		# v1 remains unchanged on disk; migration only normalizes the in-memory model.
 		blueprint.integrity_hash = calculated_hash
 
 	return blueprint
 
-static func _migrate_v1(value: Dictionary) -> Dictionary:
+static func _migrate_v1(value: Dictionary) -> Variant:
 	var migrated := value.duplicate(true)
 	migrated["version"] = CURRENT_VERSION
 	for index in migrated.parts.size():
