@@ -1,0 +1,26 @@
+name: Quirk toolchain verification
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - tools/bootstrap-quirk.sh
+      - .github/workflows/quirk-toolchain.yml
+permissions:
+  contents: read
+jobs:
+  bootstrap:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install and verify toolchain
+        shell: bash
+        run: |
+          set -o pipefail
+          bash tools/bootstrap-quirk.sh 2>&1 | tee toolchain.log
+      - name: Upload verification log
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: quirk-toolchain-log
+          path: toolchain.log
