@@ -11,11 +11,11 @@ jobs:
   bootstrap:
     runs-on: ubuntu-24.04
     timeout-minutes: 30
-    env:
-      MYTHOS_TOOL_ROOT: ${{ runner.temp }}/mythos-tools
     steps:
       - uses: actions/checkout@v4
       - name: Install and verify analysis tools
+        env:
+          MYTHOS_TOOL_ROOT: ${{ runner.temp }}/mythos-tools
         shell: bash
         run: |
           set -o pipefail
