@@ -1,0 +1,17 @@
+{
+	"bit_exact_passes": 425,
+	"failures": [],
+	"godot_version": {
+		"build": "official",
+		"hash": "6b1d9928daae3867beddb1110a99468b4b09cf34",
+		"hex": 264192,
+		"major": 4,
+		"minor": 8,
+		"patch": 0,
+		"status": "stable",
+		"string": "4.8-stable (official)",
+		"timestamp": 0
+	},
+	"native_vector_cases": 425,
+	"scope": "six recovered numerical methods; not complete gameplay or visual fidelity"
+}

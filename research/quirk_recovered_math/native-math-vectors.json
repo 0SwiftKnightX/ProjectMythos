@@ -1,0 +1,3906 @@
+{
+  "source": "unmodified ARM64 instructions in Unicorn 2.1.4; initialized IL2CPP object fixture",
+  "scope": "six bounded numerical methods, not complete Gizmo physics",
+  "cases": [
+    {
+      "function": "top_speed",
+      "args": [
+        -1.0
+      ],
+      "native_bits": "c1c00000",
+      "native_result": -24.0,
+      "method_address": "0x1430b04"
+    },
+    {
+      "function": "top_speed",
+      "args": [
+        0.0
+      ],
+      "native_bits": "40c00000",
+      "native_result": 6.0,
+      "method_address": "0x1430b04"
+    },
+    {
+      "function": "top_speed",
+      "args": [
+        0.125
+      ],
+      "native_bits": "411c0000",
+      "native_result": 9.75,
+      "method_address": "0x1430b04"
+    },
+    {
+      "function": "top_speed",
+      "args": [
+        0.5
+      ],
+      "native_bits": "41a80000",
+      "native_result": 21.0,
+      "method_address": "0x1430b04"
+    },
+    {
+      "function": "top_speed",
+      "args": [
+        1.0
+      ],
+      "native_bits": "42100000",
+      "native_result": 36.0,
+      "method_address": "0x1430b04"
+    },
+    {
+      "function": "top_speed",
+      "args": [
+        1.5
+      ],
+      "native_bits": "424c0000",
+      "native_result": 51.0,
+      "method_address": "0x1430b04"
+    },
+    {
+      "function": "top_speed",
+      "args": [
+        0.7154956459999084
+      ],
+      "native_bits": "41dbb80d",
+      "native_result": 27.464868545532227,
+      "method_address": "0x1430b04"
+    },
+    {
+      "function": "top_speed",
+      "args": [
+        -1.703635811805725
+      ],
+      "native_bits": "c2346fb1",
+      "native_result": -45.109073638916016,
+      "method_address": "0x1430b04"
+    },
+    {
+      "function": "top_speed",
+      "args": [
+        -0.014998574741184711
+      ],
+      "native_bits": "40b199f3",
+      "native_result": 5.550042629241943,
+      "method_address": "0x1430b04"
+    },
+    {
+      "function": "top_speed",
+      "args": [
+        -0.7726411819458008
+      ],
+      "native_bits": "c1896f13",
+      "native_result": -17.179235458374023,
+      "method_address": "0x1430b04"
+    },
+    {
+      "function": "top_speed",
+      "args": [
+        0.4329749345779419
+      ],
+      "native_bits": "4197e9fb",
+      "native_result": 18.989248275756836,
+      "method_address": "0x1430b04"
+    },
+    {
+      "function": "top_speed",
+      "args": [
+        -0.09111345559358597
+      ],
+      "native_bits": "40510fea",
+      "native_result": 3.2665963172912598,
+      "method_address": "0x1430b04"
+    },
+    {
+      "function": "top_speed",
+      "args": [
+        1.9485962390899658
+      ],
+      "native_bits": "4280ea70",
+      "native_result": 64.4578857421875,
+      "method_address": "0x1430b04"
+    },
+    {
+      "function": "top_speed",
+      "args": [
+        -0.791415810585022
+      ],
+      "native_bits": "c18df096",
+      "native_result": -17.742473602294922,
+      "method_address": "0x1430b04"
+    },
+    {
+      "function": "top_speed",
+      "args": [
+        0.2804564833641052
+      ],
+      "native_bits": "41669e7e",
+      "native_result": 14.413694381713867,
+      "method_address": "0x1430b04"
+    },
+    {
+      "function": "top_speed",
+      "args": [
+        0.3327019214630127
+      ],
+      "native_bits": "417fb26a",
+      "native_result": 15.981058120727539,
+      "method_address": "0x1430b04"
+    },
+    {
+      "function": "top_speed",
+      "args": [
+        -0.9267076849937439
+      ],
+      "native_bits": "c1ae68ec",
+      "native_result": -21.801231384277344,
+      "method_address": "0x1430b04"
+    },
+    {
+      "function": "top_speed",
+      "args": [
+        -1.9699785709381104
+      ],
+      "native_bits": "c25465be",
+      "native_result": -53.09935760498047,
+      "method_address": "0x1430b04"
+    },
+    {
+      "function": "top_speed",
+      "args": [
+        1.4298771619796753
+      ],
+      "native_bits": "424395d4",
+      "native_result": 48.89631652832031,
+      "method_address": "0x1430b04"
+    },
+    {
+      "function": "top_speed",
+      "args": [
+        -1.2243926525115967
+      ],
+      "native_bits": "c1f5dab0",
+      "native_result": -30.731781005859375,
+      "method_address": "0x1430b04"
+    },
+    {
+      "function": "top_speed",
+      "args": [
+        0.6579853892326355
+      ],
+      "native_bits": "41cdea9f",
+      "native_result": 25.739561080932617,
+      "method_address": "0x1430b04"
+    },
+    {
+      "function": "top_speed",
+      "args": [
+        1.0511928796768188
+      ],
+      "native_bits": "421624a5",
+      "native_result": 37.53578567504883,
+      "method_address": "0x1430b04"
+    },
+    {
+      "function": "top_speed",
+      "args": [
+        0.9080212712287903
+      ],
+      "native_bits": "4204f66a",
+      "native_result": 33.240638732910156,
+      "method_address": "0x1430b04"
+    },
+    {
+      "function": "top_speed",
+      "args": [
+        1.751380443572998
+      ],
+      "native_bits": "426a2a68",
+      "native_result": 58.541412353515625,
+      "method_address": "0x1430b04"
+    },
+    {
+      "function": "top_speed",
+      "args": [
+        -0.4193016588687897
+      ],
+      "native_bits": "c0d28794",
+      "native_result": -6.579050064086914,
+      "method_address": "0x1430b04"
+    },
+    {
+      "function": "top_speed",
+      "args": [
+        0.025940829887986183
+      ],
+      "native_bits": "40d8e738",
+      "native_result": 6.778224945068359,
+      "method_address": "0x1430b04"
+    },
+    {
+      "function": "top_speed",
+      "args": [
+        1.869943618774414
+      ],
+      "native_bits": "427864ab",
+      "native_result": 62.09830856323242,
+      "method_address": "0x1430b04"
+    },
+    {
+      "function": "top_speed",
+      "args": [
+        0.9271072745323181
+      ],
+      "native_bits": "420740bc",
+      "native_result": 33.81321716308594,
+      "method_address": "0x1430b04"
+    },
+    {
+      "function": "top_speed",
+      "args": [
+        0.7933200001716614
+      ],
+      "native_bits": "41ee6595",
+      "native_result": 29.79960060119629,
+      "method_address": "0x1430b04"
+    },
+    {
+      "function": "top_speed",
+      "args": [
+        1.77849280834198
+      ],
+      "native_bits": "426d6b4d",
+      "native_result": 59.35478591918945,
+      "method_address": "0x1430b04"
+    },
+    {
+      "function": "top_speed",
+      "args": [
+        -0.5047308206558228
+      ],
+      "native_bits": "c1124553",
+      "native_result": -9.141924858093262,
+      "method_address": "0x1430b04"
+    },
+    {
+      "function": "top_speed",
+      "args": [
+        -0.5938565135002136
+      ],
+      "native_bits": "c13d0d16",
+      "native_result": -11.815694808959961,
+      "method_address": "0x1430b04"
+    },
+    {
+      "function": "top_speed",
+      "args": [
+        -1.6398558616638184
+      ],
+      "native_bits": "c22cc85f",
+      "native_result": -43.195674896240234,
+      "method_address": "0x1430b04"
+    },
+    {
+      "function": "top_speed",
+      "args": [
+        -0.6832501888275146
+      ],
+      "native_bits": "c167f5c8",
+      "native_result": -14.497505187988281,
+      "method_address": "0x1430b04"
+    },
+    {
+      "function": "top_speed",
+      "args": [
+        1.933355450630188
+      ],
+      "native_bits": "42800057",
+      "native_result": 64.00066375732422,
+      "method_address": "0x1430b04"
+    },
+    {
+      "function": "top_speed",
+      "args": [
+        1.5706877708435059
+      ],
+      "native_bits": "42547b87",
+      "native_result": 53.12063217163086,
+      "method_address": "0x1430b04"
+    },
+    {
+      "function": "top_speed",
+      "args": [
+        -1.7801140546798706
+      ],
+      "native_bits": "c23d9d1b",
+      "native_result": -47.40342330932617,
+      "method_address": "0x1430b04"
+    },
+    {
+      "function": "top_speed",
+      "args": [
+        0.7594996094703674
+      ],
+      "native_bits": "41e647a8",
+      "native_result": 28.784988403320312,
+      "method_address": "0x1430b04"
+    },
+    {
+      "function": "top_speed",
+      "args": [
+        1.0102399587631226
+      ],
+      "native_bits": "42113a92",
+      "native_result": 36.30719757080078,
+      "method_address": "0x1430b04"
+    },
+    {
+      "function": "top_speed",
+      "args": [
+        0.17608752846717834
+      ],
+      "native_bits": "413485a2",
+      "native_result": 11.282625198364258,
+      "method_address": "0x1430b04"
+    },
+    {
+      "function": "top_speed",
+      "args": [
+        0.5727533102035522
+      ],
+      "native_bits": "41b975f7",
+      "native_result": 23.182600021362305,
+      "method_address": "0x1430b04"
+    },
+    {
+      "function": "top_speed",
+      "args": [
+        0.43438825011253357
+      ],
+      "native_bits": "419840d0",
+      "native_result": 19.031646728515625,
+      "method_address": "0x1430b04"
+    },
+    {
+      "function": "top_speed",
+      "args": [
+        0.8777598738670349
+      ],
+      "native_bits": "420154c8",
+      "native_result": 32.332794189453125,
+      "method_address": "0x1430b04"
+    },
+    {
+      "function": "top_speed",
+      "args": [
+        1.1273834705352783
+      ],
+      "native_bits": "421f4938",
+      "native_result": 39.821502685546875,
+      "method_address": "0x1430b04"
+    },
+    {
+      "function": "top_speed",
+      "args": [
+        1.5156447887420654
+      ],
+      "native_bits": "424de09c",
+      "native_result": 51.46934509277344,
+      "method_address": "0x1430b04"
+    },
+    {
+      "function": "top_speed",
+      "args": [
+        -1.3718793392181396
+      ],
+      "native_bits": "c20ca022",
+      "native_result": -35.15637969970703,
+      "method_address": "0x1430b04"
+    },
+    {
+      "function": "top_speed",
+      "args": [
+        -1.6050385236740112
+      ],
+      "native_bits": "c2289ac9",
+      "native_result": -42.15115737915039,
+      "method_address": "0x1430b04"
+    },
+    {
+      "function": "top_speed",
+      "args": [
+        -0.5654178857803345
+      ],
+      "native_bits": "c12f668c",
+      "native_result": -10.962535858154297,
+      "method_address": "0x1430b04"
+    },
+    {
+      "function": "top_speed",
+      "args": [
+        -0.10370342433452606
+      ],
+      "native_bits": "4038e3b1",
+      "native_result": 2.888897180557251,
+      "method_address": "0x1430b04"
+    },
+    {
+      "function": "top_speed",
+      "args": [
+        -1.1624341011047363
+      ],
+      "native_bits": "c1e6fbf4",
+      "native_result": -28.873023986816406,
+      "method_address": "0x1430b04"
+    },
+    {
+      "function": "top_speed",
+      "args": [
+        1.8808497190475464
+      ],
+      "native_bits": "4279b3b4",
+      "native_result": 62.42549133300781,
+      "method_address": "0x1430b04"
+    },
+    {
+      "function": "top_speed",
+      "args": [
+        1.067091464996338
+      ],
+      "native_bits": "42180d0d",
+      "native_result": 38.01274490356445,
+      "method_address": "0x1430b04"
+    },
+    {
+      "function": "top_speed",
+      "args": [
+        -1.1157881021499634
+      ],
+      "native_bits": "c1dbca06",
+      "native_result": -27.473644256591797,
+      "method_address": "0x1430b04"
+    },
+    {
+      "function": "top_speed",
+      "args": [
+        -1.0867172479629517
+      ],
+      "native_bits": "c1d4cfe8",
+      "native_result": -26.601516723632812,
+      "method_address": "0x1430b04"
+    },
+    {
+      "function": "top_speed",
+      "args": [
+        -0.6748072504997253
+      ],
+      "native_bits": "c163e850",
+      "native_result": -14.244216918945312,
+      "method_address": "0x1430b04"
+    },
+    {
+      "function": "top_speed",
+      "args": [
+        1.8753446340560913
+      ],
+      "native_bits": "42790a96",
+      "native_result": 62.260337829589844,
+      "method_address": "0x1430b04"
+    },
+    {
+      "function": "top_speed",
+      "args": [
+        -1.3571478128433228
+      ],
+      "native_bits": "c20adb95",
+      "native_result": -34.71443557739258,
+      "method_address": "0x1430b04"
+    },
+    {
+      "function": "top_speed",
+      "args": [
+        1.8358811140060425
+      ],
+      "native_bits": "42744e45",
+      "native_result": 61.07643508911133,
+      "method_address": "0x1430b04"
+    },
+    {
+      "function": "top_speed",
+      "args": [
+        -0.6840422749519348
+      ],
+      "native_bits": "c168571e",
+      "native_result": -14.521268844604492,
+      "method_address": "0x1430b04"
+    },
+    {
+      "function": "top_speed",
+      "args": [
+        -1.8446147441864014
+      ],
+      "native_bits": "c2455a91",
+      "native_result": -49.338443756103516,
+      "method_address": "0x1430b04"
+    },
+    {
+      "function": "top_speed",
+      "args": [
+        -0.4938490092754364
+      ],
+      "native_bits": "c10d0c2b",
+      "native_result": -8.815470695495605,
+      "method_address": "0x1430b04"
+    },
+    {
+      "function": "top_speed",
+      "args": [
+        1.7197697162628174
+      ],
+      "native_bits": "42665f53",
+      "native_result": 57.59309005737305,
+      "method_address": "0x1430b04"
+    },
+    {
+      "function": "top_speed",
+      "args": [
+        1.9595046043395996
+      ],
+      "native_bits": "428191fe",
+      "native_result": 64.78514099121094,
+      "method_address": "0x1430b04"
+    },
+    {
+      "function": "top_speed",
+      "args": [
+        0.21178553998470306
+      ],
+      "native_bits": "4145a835",
+      "native_result": 12.35356616973877,
+      "method_address": "0x1430b04"
+    },
+    {
+      "function": "top_speed",
+      "args": [
+        -1.271429419517517
+      ],
+      "native_bits": "c2009250",
+      "native_result": -32.14288330078125,
+      "method_address": "0x1430b04"
+    },
+    {
+      "function": "top_speed",
+      "args": [
+        -1.2981599569320679
+      ],
+      "native_bits": "c203c779",
+      "native_result": -32.94479751586914,
+      "method_address": "0x1430b04"
+    },
+    {
+      "function": "top_speed",
+      "args": [
+        0.1807163506746292
+      ],
+      "native_bits": "4136be6d",
+      "native_result": 11.421490669250488,
+      "method_address": "0x1430b04"
+    },
+    {
+      "function": "top_speed",
+      "args": [
+        -0.5177956819534302
+      ],
+      "native_bits": "c1188abc",
+      "native_result": -9.533870697021484,
+      "method_address": "0x1430b04"
+    },
+    {
+      "function": "top_speed",
+      "args": [
+        -0.20790362358093262
+      ],
+      "native_bits": "be72cca0",
+      "native_result": -0.23710870742797852,
+      "method_address": "0x1430b04"
+    },
+    {
+      "function": "top_speed",
+      "args": [
+        1.4279764890670776
+      ],
+      "native_bits": "42435b70",
+      "native_result": 48.83929443359375,
+      "method_address": "0x1430b04"
+    },
+    {
+      "function": "throttle_gain",
+      "args": [
+        -1.0
+      ],
+      "native_bits": "c1400000",
+      "native_result": -12.0,
+      "method_address": "0x1430acc"
+    },
+    {
+      "function": "throttle_gain",
+      "args": [
+        0.0
+      ],
+      "native_bits": "40c00000",
+      "native_result": 6.0,
+      "method_address": "0x1430acc"
+    },
+    {
+      "function": "throttle_gain",
+      "args": [
+        0.125
+      ],
+      "native_bits": "41040000",
+      "native_result": 8.25,
+      "method_address": "0x1430acc"
+    },
+    {
+      "function": "throttle_gain",
+      "args": [
+        0.5
+      ],
+      "native_bits": "41700000",
+      "native_result": 15.0,
+      "method_address": "0x1430acc"
+    },
+    {
+      "function": "throttle_gain",
+      "args": [
+        1.0
+      ],
+      "native_bits": "41c00000",
+      "native_result": 24.0,
+      "method_address": "0x1430acc"
+    },
+    {
+      "function": "throttle_gain",
+      "args": [
+        1.5
+      ],
+      "native_bits": "42040000",
+      "native_result": 33.0,
+      "method_address": "0x1430acc"
+    },
+    {
+      "function": "throttle_gain",
+      "args": [
+        0.7154956459999084
+      ],
+      "native_bits": "41970808",
+      "native_result": 18.878921508789062,
+      "method_address": "0x1430acc"
+    },
+    {
+      "function": "throttle_gain",
+      "args": [
+        -1.703635811805725
+      ],
+      "native_bits": "c1c552d5",
+      "native_result": -24.66544532775879,
+      "method_address": "0x1430acc"
+    },
+    {
+      "function": "throttle_gain",
+      "args": [
+        -0.014998574741184711
+      ],
+      "native_bits": "40b75c5f",
+      "native_result": 5.730025768280029,
+      "method_address": "0x1430acc"
+    },
+    {
+      "function": "throttle_gain",
+      "args": [
+        -0.7726411819458008
+      ],
+      "native_bits": "c0fd0a94",
+      "native_result": -7.907541275024414,
+      "method_address": "0x1430acc"
+    },
+    {
+      "function": "throttle_gain",
+      "args": [
+        0.4329749345779419
+      ],
+      "native_bits": "415cb260",
+      "native_result": 13.793548583984375,
+      "method_address": "0x1430acc"
+    },
+    {
+      "function": "throttle_gain",
+      "args": [
+        -0.09111345559358597
+      ],
+      "native_bits": "408b84c6",
+      "native_result": 4.359957695007324,
+      "method_address": "0x1430acc"
+    },
+    {
+      "function": "throttle_gain",
+      "args": [
+        1.9485962390899658
+      ],
+      "native_bits": "42244c87",
+      "native_result": 41.07473373413086,
+      "method_address": "0x1430acc"
+    },
+    {
+      "function": "throttle_gain",
+      "args": [
+        -0.791415810585022
+      ],
+      "native_bits": "c103ed81",
+      "native_result": -8.245484352111816,
+      "method_address": "0x1430acc"
+    },
+    {
+      "function": "throttle_gain",
+      "args": [
+        0.2804564833641052
+      ],
+      "native_bits": "4130c57f",
+      "native_result": 11.048216819763184,
+      "method_address": "0x1430acc"
+    },
+    {
+      "function": "throttle_gain",
+      "args": [
+        0.3327019214630127
+      ],
+      "native_bits": "413fd172",
+      "native_result": 11.98863410949707,
+      "method_address": "0x1430acc"
+    },
+    {
+      "function": "throttle_gain",
+      "args": [
+        -0.9267076849937439
+      ],
+      "native_bits": "c12ae44e",
+      "native_result": -10.68073844909668,
+      "method_address": "0x1430acc"
+    },
+    {
+      "function": "throttle_gain",
+      "args": [
+        -1.9699785709381104
+      ],
+      "native_bits": "c1ebad4a",
+      "native_result": -29.459613800048828,
+      "method_address": "0x1430acc"
+    },
+    {
+      "function": "throttle_gain",
+      "args": [
+        1.4298771619796753
+      ],
+      "native_bits": "41fde6fe",
+      "native_result": 31.737789154052734,
+      "method_address": "0x1430acc"
+    },
+    {
+      "function": "throttle_gain",
+      "args": [
+        -1.2243926525115967
+      ],
+      "native_bits": "c1805003",
+      "native_result": -16.0390682220459,
+      "method_address": "0x1430acc"
+    },
+    {
+      "function": "throttle_gain",
+      "args": [
+        0.6579853892326355
+      ],
+      "native_bits": "418ebff9",
+      "native_result": 17.84373664855957,
+      "method_address": "0x1430acc"
+    },
+    {
+      "function": "throttle_gain",
+      "args": [
+        1.0511928796768188
+      ],
+      "native_bits": "41c75f2d",
+      "native_result": 24.921472549438477,
+      "method_address": "0x1430acc"
+    },
+    {
+      "function": "throttle_gain",
+      "args": [
+        0.9080212712287903
+      ],
+      "native_bits": "41b2c14c",
+      "native_result": 22.344383239746094,
+      "method_address": "0x1430acc"
+    },
+    {
+      "function": "throttle_gain",
+      "args": [
+        1.751380443572998
+      ],
+      "native_bits": "42161972",
+      "native_result": 37.52484893798828,
+      "method_address": "0x1430acc"
+    },
+    {
+      "function": "throttle_gain",
+      "args": [
+        -0.4193016588687897
+      ],
+      "native_bits": "bfc61230",
+      "native_result": -1.5474300384521484,
+      "method_address": "0x1430acc"
+    },
+    {
+      "function": "throttle_gain",
+      "args": [
+        0.025940829887986183
+      ],
+      "native_bits": "40cef122",
+      "native_result": 6.466935157775879,
+      "method_address": "0x1430acc"
+    },
+    {
+      "function": "throttle_gain",
+      "args": [
+        1.869943618774414
+      ],
+      "native_bits": "421ea2cd",
+      "native_result": 39.65898513793945,
+      "method_address": "0x1430acc"
+    },
+    {
+      "function": "throttle_gain",
+      "args": [
+        0.9271072745323181
+      ],
+      "native_bits": "41b580e2",
+      "native_result": 22.687931060791016,
+      "method_address": "0x1430acc"
+    },
+    {
+      "function": "throttle_gain",
+      "args": [
+        0.7933200001716614
+      ],
+      "native_bits": "41a23cf3",
+      "native_result": 20.279760360717773,
+      "method_address": "0x1430acc"
+    },
+    {
+      "function": "throttle_gain",
+      "args": [
+        1.77849280834198
+      ],
+      "native_bits": "42180d2e",
+      "native_result": 38.01287078857422,
+      "method_address": "0x1430acc"
+    },
+    {
+      "function": "throttle_gain",
+      "args": [
+        -0.5047308206558228
+      ],
+      "native_bits": "c045732c",
+      "native_result": -3.0851545333862305,
+      "method_address": "0x1430acc"
+    },
+    {
+      "function": "throttle_gain",
+      "args": [
+        -0.5938565135002136
+      ],
+      "native_bits": "c0960fb4",
+      "native_result": -4.689416885375977,
+      "method_address": "0x1430acc"
+    },
+    {
+      "function": "throttle_gain",
+      "args": [
+        -1.6398558616638184
+      ],
+      "native_bits": "c1bc23a6",
+      "native_result": -23.517406463623047,
+      "method_address": "0x1430acc"
+    },
+    {
+      "function": "throttle_gain",
+      "args": [
+        -0.6832501888275146
+      ],
+      "native_bits": "c0c98d58",
+      "native_result": -6.298503875732422,
+      "method_address": "0x1430acc"
+    },
+    {
+      "function": "throttle_gain",
+      "args": [
+        1.933355450630188
+      ],
+      "native_bits": "4223339c",
+      "native_result": 40.80039978027344,
+      "method_address": "0x1430acc"
+    },
+    {
+      "function": "throttle_gain",
+      "args": [
+        1.5706877708435059
+      ],
+      "native_bits": "420916eb",
+      "native_result": 34.27238082885742,
+      "method_address": "0x1430acc"
+    },
+    {
+      "function": "throttle_gain",
+      "args": [
+        -1.7801140546798706
+      ],
+      "native_bits": "c1d05620",
+      "native_result": -26.04205322265625,
+      "method_address": "0x1430acc"
+    },
+    {
+      "function": "throttle_gain",
+      "args": [
+        0.7594996094703674
+      ],
+      "native_bits": "419d5e32",
+      "native_result": 19.67099380493164,
+      "method_address": "0x1430acc"
+    },
+    {
+      "function": "throttle_gain",
+      "args": [
+        1.0102399587631226
+      ],
+      "native_bits": "41c1797c",
+      "native_result": 24.18431854248047,
+      "method_address": "0x1430acc"
+    },
+    {
+      "function": "throttle_gain",
+      "args": [
+        0.17608752846717834
+      ],
+      "native_bits": "4112b695",
+      "native_result": 9.169575691223145,
+      "method_address": "0x1430acc"
+    },
+    {
+      "function": "throttle_gain",
+      "args": [
+        0.5727533102035522
+      ],
+      "native_bits": "418279fa",
+      "native_result": 16.309558868408203,
+      "method_address": "0x1430acc"
+    },
+    {
+      "function": "throttle_gain",
+      "args": [
+        0.43438825011253357
+      ],
+      "native_bits": "415d1a94",
+      "native_result": 13.818988800048828,
+      "method_address": "0x1430acc"
+    },
+    {
+      "function": "throttle_gain",
+      "args": [
+        0.8777598738670349
+      ],
+      "native_bits": "41ae65be",
+      "native_result": 21.799678802490234,
+      "method_address": "0x1430acc"
+    },
+    {
+      "function": "throttle_gain",
+      "args": [
+        1.1273834705352783
+      ],
+      "native_bits": "41d257dd",
+      "native_result": 26.29290199279785,
+      "method_address": "0x1430acc"
+    },
+    {
+      "function": "throttle_gain",
+      "args": [
+        1.5156447887420654
+      ],
+      "native_bits": "4205205e",
+      "native_result": 33.28160858154297,
+      "method_address": "0x1430acc"
+    },
+    {
+      "function": "throttle_gain",
+      "args": [
+        -1.3718793392181396
+      ],
+      "native_bits": "c1958cf6",
+      "native_result": -18.693828582763672,
+      "method_address": "0x1430acc"
+    },
+    {
+      "function": "throttle_gain",
+      "args": [
+        -1.6050385236740112
+      ],
+      "native_bits": "c1b72024",
+      "native_result": -22.89069366455078,
+      "method_address": "0x1430acc"
+    },
+    {
+      "function": "throttle_gain",
+      "args": [
+        -0.5654178857803345
+      ],
+      "native_bits": "c085ae42",
+      "native_result": -4.177521705627441,
+      "method_address": "0x1430acc"
+    },
+    {
+      "function": "throttle_gain",
+      "args": [
+        -0.10370342433452606
+      ],
+      "native_bits": "4084444f",
+      "native_result": 4.133338451385498,
+      "method_address": "0x1430acc"
+    },
+    {
+      "function": "throttle_gain",
+      "args": [
+        -1.1624341011047363
+      ],
+      "native_bits": "c16ec7f0",
+      "native_result": -14.923812866210938,
+      "method_address": "0x1430acc"
+    },
+    {
+      "function": "throttle_gain",
+      "args": [
+        1.8808497190475464
+      ],
+      "native_bits": "421f6bd2",
+      "native_result": 39.85529327392578,
+      "method_address": "0x1430acc"
+    },
+    {
+      "function": "throttle_gain",
+      "args": [
+        1.067091464996338
+      ],
+      "native_bits": "41c9a942",
+      "native_result": 25.207645416259766,
+      "method_address": "0x1430acc"
+    },
+    {
+      "function": "throttle_gain",
+      "args": [
+        -1.1157881021499634
+      ],
+      "native_bits": "c16158d4",
+      "native_result": -14.084186553955078,
+      "method_address": "0x1430acc"
+    },
+    {
+      "function": "throttle_gain",
+      "args": [
+        -1.0867172479629517
+      ],
+      "native_bits": "c158f97e",
+      "native_result": -13.560911178588867,
+      "method_address": "0x1430acc"
+    },
+    {
+      "function": "throttle_gain",
+      "args": [
+        -0.6748072504997253
+      ],
+      "native_bits": "c0c4b060",
+      "native_result": -6.1465301513671875,
+      "method_address": "0x1430acc"
+    },
+    {
+      "function": "throttle_gain",
+      "args": [
+        1.8753446340560913
+      ],
+      "native_bits": "421f065a",
+      "native_result": 39.756202697753906,
+      "method_address": "0x1430acc"
+    },
+    {
+      "function": "throttle_gain",
+      "args": [
+        -1.3571478128433228
+      ],
+      "native_bits": "c1936de6",
+      "native_result": -18.428661346435547,
+      "method_address": "0x1430acc"
+    },
+    {
+      "function": "throttle_gain",
+      "args": [
+        1.8358811140060425
+      ],
+      "native_bits": "421c2ef6",
+      "native_result": 39.045860290527344,
+      "method_address": "0x1430acc"
+    },
+    {
+      "function": "throttle_gain",
+      "args": [
+        -0.6840422749519348
+      ],
+      "native_bits": "c0ca0224",
+      "native_result": -6.312761306762695,
+      "method_address": "0x1430acc"
+    },
+    {
+      "function": "throttle_gain",
+      "args": [
+        -1.8446147441864014
+      ],
+      "native_bits": "c1d99fe0",
+      "native_result": -27.20306396484375,
+      "method_address": "0x1430acc"
+    },
+    {
+      "function": "throttle_gain",
+      "args": [
+        -0.4938490092754364
+      ],
+      "native_bits": "c038ea00",
+      "native_result": -2.8892822265625,
+      "method_address": "0x1430acc"
+    },
+    {
+      "function": "throttle_gain",
+      "args": [
+        1.7197697162628174
+      ],
+      "native_bits": "4213d2cc",
+      "native_result": 36.95585632324219,
+      "method_address": "0x1430acc"
+    },
+    {
+      "function": "throttle_gain",
+      "args": [
+        1.9595046043395996
+      ],
+      "native_bits": "42251597",
+      "native_result": 41.27108383178711,
+      "method_address": "0x1430acc"
+    },
+    {
+      "function": "throttle_gain",
+      "args": [
+        0.21178553998470306
+      ],
+      "native_bits": "411cfe86",
+      "native_result": 9.812139511108398,
+      "method_address": "0x1430acc"
+    },
+    {
+      "function": "throttle_gain",
+      "args": [
+        -1.271429419517517
+      ],
+      "native_bits": "c18715f9",
+      "native_result": -16.88572883605957,
+      "method_address": "0x1430acc"
+    },
+    {
+      "function": "throttle_gain",
+      "args": [
+        -1.2981599569320679
+      ],
+      "native_bits": "c18aef5e",
+      "native_result": -17.366878509521484,
+      "method_address": "0x1430acc"
+    },
+    {
+      "function": "throttle_gain",
+      "args": [
+        0.1807163506746292
+      ],
+      "native_bits": "41140bdb",
+      "native_result": 9.252894401550293,
+      "method_address": "0x1430acc"
+    },
+    {
+      "function": "throttle_gain",
+      "args": [
+        -0.5177956819534302
+      ],
+      "native_bits": "c0548028",
+      "native_result": -3.320322036743164,
+      "method_address": "0x1430acc"
+    },
+    {
+      "function": "throttle_gain",
+      "args": [
+        -0.20790362358093262
+      ],
+      "native_bits": "40107eba",
+      "native_result": 2.257734775543213,
+      "method_address": "0x1430acc"
+    },
+    {
+      "function": "throttle_gain",
+      "args": [
+        1.4279764890670776
+      ],
+      "native_bits": "41fda0ed",
+      "native_result": 31.703577041625977,
+      "method_address": "0x1430acc"
+    },
+    {
+      "function": "top_speed_flight",
+      "args": [
+        -1.0
+      ],
+      "native_bits": "c1f00000",
+      "native_result": -30.0,
+      "method_address": "0x1430b3c"
+    },
+    {
+      "function": "top_speed_flight",
+      "args": [
+        0.0
+      ],
+      "native_bits": "40f00000",
+      "native_result": 7.5,
+      "method_address": "0x1430b3c"
+    },
+    {
+      "function": "top_speed_flight",
+      "args": [
+        0.125
+      ],
+      "native_bits": "41430000",
+      "native_result": 12.1875,
+      "method_address": "0x1430b3c"
+    },
+    {
+      "function": "top_speed_flight",
+      "args": [
+        0.5
+      ],
+      "native_bits": "41d20000",
+      "native_result": 26.25,
+      "method_address": "0x1430b3c"
+    },
+    {
+      "function": "top_speed_flight",
+      "args": [
+        1.0
+      ],
+      "native_bits": "42340000",
+      "native_result": 45.0,
+      "method_address": "0x1430b3c"
+    },
+    {
+      "function": "top_speed_flight",
+      "args": [
+        1.5
+      ],
+      "native_bits": "427f0000",
+      "native_result": 63.75,
+      "method_address": "0x1430b3c"
+    },
+    {
+      "function": "top_speed_flight",
+      "args": [
+        0.7154956459999084
+      ],
+      "native_bits": "42095308",
+      "native_result": 34.331085205078125,
+      "method_address": "0x1430b3c"
+    },
+    {
+      "function": "top_speed_flight",
+      "args": [
+        -1.703635811805725
+      ],
+      "native_bits": "c2618b9d",
+      "native_result": -56.3863410949707,
+      "method_address": "0x1430b3c"
+    },
+    {
+      "function": "top_speed_flight",
+      "args": [
+        -0.014998574741184711
+      ],
+      "native_bits": "40de0070",
+      "native_result": 6.937553405761719,
+      "method_address": "0x1430b3c"
+    },
+    {
+      "function": "top_speed_flight",
+      "args": [
+        -0.7726411819458008
+      ],
+      "native_bits": "c1abcad8",
+      "native_result": -21.474044799804688,
+      "method_address": "0x1430b3c"
+    },
+    {
+      "function": "top_speed_flight",
+      "args": [
+        0.4329749345779419
+      ],
+      "native_bits": "41bde47a",
+      "native_result": 23.736560821533203,
+      "method_address": "0x1430b3c"
+    },
+    {
+      "function": "top_speed_flight",
+      "args": [
+        -0.09111345559358597
+      ],
+      "native_bits": "4082a9f2",
+      "native_result": 4.083245277404785,
+      "method_address": "0x1430b3c"
+    },
+    {
+      "function": "top_speed_flight",
+      "args": [
+        1.9485962390899658
+      ],
+      "native_bits": "42a1250c",
+      "native_result": 80.57235717773438,
+      "method_address": "0x1430b3c"
+    },
+    {
+      "function": "top_speed_flight",
+      "args": [
+        -0.791415810585022
+      ],
+      "native_bits": "c1b16cbc",
+      "native_result": -22.17809295654297,
+      "method_address": "0x1430b3c"
+    },
+    {
+      "function": "top_speed_flight",
+      "args": [
+        0.2804564833641052
+      ],
+      "native_bits": "4190230f",
+      "native_result": 18.017118453979492,
+      "method_address": "0x1430b3c"
+    },
+    {
+      "function": "top_speed_flight",
+      "args": [
+        0.3327019214630127
+      ],
+      "native_bits": "419fcf82",
+      "native_result": 19.976322174072266,
+      "method_address": "0x1430b3c"
+    },
+    {
+      "function": "top_speed_flight",
+      "args": [
+        -0.9267076849937439
+      ],
+      "native_bits": "c1da0326",
+      "native_result": -27.251537322998047,
+      "method_address": "0x1430b3c"
+    },
+    {
+      "function": "top_speed_flight",
+      "args": [
+        -1.9699785709381104
+      ],
+      "native_bits": "c284bf97",
+      "native_result": -66.37419891357422,
+      "method_address": "0x1430b3c"
+    },
+    {
+      "function": "top_speed_flight",
+      "args": [
+        1.4298771619796753
+      ],
+      "native_bits": "42747b48",
+      "native_result": 61.120391845703125,
+      "method_address": "0x1430b3c"
+    },
+    {
+      "function": "top_speed_flight",
+      "args": [
+        -1.2243926525115967
+      ],
+      "native_bits": "c219a8ae",
+      "native_result": -38.41472625732422,
+      "method_address": "0x1430b3c"
+    },
+    {
+      "function": "top_speed_flight",
+      "args": [
+        0.6579853892326355
+      ],
+      "native_bits": "4200b2a4",
+      "native_result": 32.17445373535156,
+      "method_address": "0x1430b3c"
+    },
+    {
+      "function": "top_speed_flight",
+      "args": [
+        1.0511928796768188
+      ],
+      "native_bits": "423badce",
+      "native_result": 46.91973114013672,
+      "method_address": "0x1430b3c"
+    },
+    {
+      "function": "top_speed_flight",
+      "args": [
+        0.9080212712287903
+      ],
+      "native_bits": "42263404",
+      "native_result": 41.55079650878906,
+      "method_address": "0x1430b3c"
+    },
+    {
+      "function": "top_speed_flight",
+      "args": [
+        1.751380443572998
+      ],
+      "native_bits": "42925a81",
+      "native_result": 73.17676544189453,
+      "method_address": "0x1430b3c"
+    },
+    {
+      "function": "top_speed_flight",
+      "args": [
+        -0.4193016588687897
+      ],
+      "native_bits": "c10394bc",
+      "native_result": -8.223812103271484,
+      "method_address": "0x1430b3c"
+    },
+    {
+      "function": "top_speed_flight",
+      "args": [
+        0.025940829887986183
+      ],
+      "native_bits": "41079083",
+      "native_result": 8.47278118133545,
+      "method_address": "0x1430b3c"
+    },
+    {
+      "function": "top_speed_flight",
+      "args": [
+        1.869943618774414
+      ],
+      "native_bits": "429b3eeb",
+      "native_result": 77.62288665771484,
+      "method_address": "0x1430b3c"
+    },
+    {
+      "function": "top_speed_flight",
+      "args": [
+        0.9271072745323181
+      ],
+      "native_bits": "422910eb",
+      "native_result": 42.26652145385742,
+      "method_address": "0x1430b3c"
+    },
+    {
+      "function": "top_speed_flight",
+      "args": [
+        0.7933200001716614
+      ],
+      "native_bits": "4214ff7d",
+      "native_result": 37.2495002746582,
+      "method_address": "0x1430b3c"
+    },
+    {
+      "function": "top_speed_flight",
+      "args": [
+        1.77849280834198
+      ],
+      "native_bits": "42946310",
+      "native_result": 74.1934814453125,
+      "method_address": "0x1430b3c"
+    },
+    {
+      "function": "top_speed_flight",
+      "args": [
+        -0.5047308206558228
+      ],
+      "native_bits": "c136d6a8",
+      "native_result": -11.427406311035156,
+      "method_address": "0x1430b3c"
+    },
+    {
+      "function": "top_speed_flight",
+      "args": [
+        -0.5938565135002136
+      ],
+      "native_bits": "c16c505c",
+      "native_result": -14.76961898803711,
+      "method_address": "0x1430b3c"
+    },
+    {
+      "function": "top_speed_flight",
+      "args": [
+        -1.6398558616638184
+      ],
+      "native_bits": "c257fa77",
+      "native_result": -53.99459457397461,
+      "method_address": "0x1430b3c"
+    },
+    {
+      "function": "top_speed_flight",
+      "args": [
+        -0.6832501888275146
+      ],
+      "native_bits": "c190f99d",
+      "native_result": -18.12188148498535,
+      "method_address": "0x1430b3c"
+    },
+    {
+      "function": "top_speed_flight",
+      "args": [
+        1.933355450630188
+      ],
+      "native_bits": "42a0006d",
+      "native_result": 80.0008316040039,
+      "method_address": "0x1430b3c"
+    },
+    {
+      "function": "top_speed_flight",
+      "args": [
+        1.5706877708435059
+      ],
+      "native_bits": "4284cd34",
+      "native_result": 66.40078735351562,
+      "method_address": "0x1430b3c"
+    },
+    {
+      "function": "top_speed_flight",
+      "args": [
+        -1.7801140546798706
+      ],
+      "native_bits": "c26d0462",
+      "native_result": -59.25428009033203,
+      "method_address": "0x1430b3c"
+    },
+    {
+      "function": "top_speed_flight",
+      "args": [
+        0.7594996094703674
+      ],
+      "native_bits": "420fecc9",
+      "native_result": 35.98123550415039,
+      "method_address": "0x1430b3c"
+    },
+    {
+      "function": "top_speed_flight",
+      "args": [
+        1.0102399587631226
+      ],
+      "native_bits": "42358937",
+      "native_result": 45.38399887084961,
+      "method_address": "0x1430b3c"
+    },
+    {
+      "function": "top_speed_flight",
+      "args": [
+        0.17608752846717834
+      ],
+      "native_bits": "4161a70c",
+      "native_result": 14.103282928466797,
+      "method_address": "0x1430b3c"
+    },
+    {
+      "function": "top_speed_flight",
+      "args": [
+        0.5727533102035522
+      ],
+      "native_bits": "41e7d374",
+      "native_result": 28.978248596191406,
+      "method_address": "0x1430b3c"
+    },
+    {
+      "function": "top_speed_flight",
+      "args": [
+        0.43438825011253357
+      ],
+      "native_bits": "41be5105",
+      "native_result": 23.789560317993164,
+      "method_address": "0x1430b3c"
+    },
+    {
+      "function": "top_speed_flight",
+      "args": [
+        0.8777598738670349
+      ],
+      "native_bits": "4221a9fb",
+      "native_result": 40.41599655151367,
+      "method_address": "0x1430b3c"
+    },
+    {
+      "function": "top_speed_flight",
+      "args": [
+        1.1273834705352783
+      ],
+      "native_bits": "42471b86",
+      "native_result": 49.776878356933594,
+      "method_address": "0x1430b3c"
+    },
+    {
+      "function": "top_speed_flight",
+      "args": [
+        1.5156447887420654
+      ],
+      "native_bits": "4280ac62",
+      "native_result": 64.33668518066406,
+      "method_address": "0x1430b3c"
+    },
+    {
+      "function": "top_speed_flight",
+      "args": [
+        -1.3718793392181396
+      ],
+      "native_bits": "c22fc82b",
+      "native_result": -43.94547653198242,
+      "method_address": "0x1430b3c"
+    },
+    {
+      "function": "top_speed_flight",
+      "args": [
+        -1.6050385236740112
+      ],
+      "native_bits": "c252c17b",
+      "native_result": -52.68894577026367,
+      "method_address": "0x1430b3c"
+    },
+    {
+      "function": "top_speed_flight",
+      "args": [
+        -0.5654178857803345
+      ],
+      "native_bits": "c15b4030",
+      "native_result": -13.703170776367188,
+      "method_address": "0x1430b3c"
+    },
+    {
+      "function": "top_speed_flight",
+      "args": [
+        -0.10370342433452606
+      ],
+      "native_bits": "40671c9e",
+      "native_result": 3.611121654510498,
+      "method_address": "0x1430b3c"
+    },
+    {
+      "function": "top_speed_flight",
+      "args": [
+        -1.1624341011047363
+      ],
+      "native_bits": "c2105d78",
+      "native_result": -36.091278076171875,
+      "method_address": "0x1430b3c"
+    },
+    {
+      "function": "top_speed_flight",
+      "args": [
+        1.8808497190475464
+      ],
+      "native_bits": "429c1051",
+      "native_result": 78.03186798095703,
+      "method_address": "0x1430b3c"
+    },
+    {
+      "function": "top_speed_flight",
+      "args": [
+        1.067091464996338
+      ],
+      "native_bits": "423e1050",
+      "native_result": 47.51593017578125,
+      "method_address": "0x1430b3c"
+    },
+    {
+      "function": "top_speed_flight",
+      "args": [
+        -1.1157881021499634
+      ],
+      "native_bits": "c2095e43",
+      "native_result": -34.3420524597168,
+      "method_address": "0x1430b3c"
+    },
+    {
+      "function": "top_speed_flight",
+      "args": [
+        -1.0867172479629517
+      ],
+      "native_bits": "c20501f1",
+      "native_result": -33.251895904541016,
+      "method_address": "0x1430b3c"
+    },
+    {
+      "function": "top_speed_flight",
+      "args": [
+        -0.6748072504997253
+      ],
+      "native_bits": "c18e7132",
+      "native_result": -17.80527114868164,
+      "method_address": "0x1430b3c"
+    },
+    {
+      "function": "top_speed_flight",
+      "args": [
+        1.8753446340560913
+      ],
+      "native_bits": "429ba69e",
+      "native_result": 77.82542419433594,
+      "method_address": "0x1430b3c"
+    },
+    {
+      "function": "top_speed_flight",
+      "args": [
+        -1.3571478128433228
+      ],
+      "native_bits": "c22d927a",
+      "native_result": -43.393043518066406,
+      "method_address": "0x1430b3c"
+    },
+    {
+      "function": "top_speed_flight",
+      "args": [
+        1.8358811140060425
+      ],
+      "native_bits": "4298b0eb",
+      "native_result": 76.34554290771484,
+      "method_address": "0x1430b3c"
+    },
+    {
+      "function": "top_speed_flight",
+      "args": [
+        -0.6840422749519348
+      ],
+      "native_bits": "c1913672",
+      "native_result": -18.15158462524414,
+      "method_address": "0x1430b3c"
+    },
+    {
+      "function": "top_speed_flight",
+      "args": [
+        -1.8446147441864014
+      ],
+      "native_bits": "c276b134",
+      "native_result": -61.67304992675781,
+      "method_address": "0x1430b3c"
+    },
+    {
+      "function": "top_speed_flight",
+      "args": [
+        -0.4938490092754364
+      ],
+      "native_bits": "c1304f36",
+      "native_result": -11.019338607788086,
+      "method_address": "0x1430b3c"
+    },
+    {
+      "function": "top_speed_flight",
+      "args": [
+        1.7197697162628174
+      ],
+      "native_bits": "428ffb94",
+      "native_result": 71.99136352539062,
+      "method_address": "0x1430b3c"
+    },
+    {
+      "function": "top_speed_flight",
+      "args": [
+        1.9595046043395996
+      ],
+      "native_bits": "42a1f67d",
+      "native_result": 80.9814224243164,
+      "method_address": "0x1430b3c"
+    },
+    {
+      "function": "top_speed_flight",
+      "args": [
+        0.21178553998470306
+      ],
+      "native_bits": "41771242",
+      "native_result": 15.441957473754883,
+      "method_address": "0x1430b3c"
+    },
+    {
+      "function": "top_speed_flight",
+      "args": [
+        -1.271429419517517
+      ],
+      "native_bits": "c220b6e4",
+      "native_result": -40.17860412597656,
+      "method_address": "0x1430b3c"
+    },
+    {
+      "function": "top_speed_flight",
+      "args": [
+        -1.2981599569320679
+      ],
+      "native_bits": "c224b958",
+      "native_result": -41.180999755859375,
+      "method_address": "0x1430b3c"
+    },
+    {
+      "function": "top_speed_flight",
+      "args": [
+        0.1807163506746292
+      ],
+      "native_bits": "41646e08",
+      "native_result": 14.276863098144531,
+      "method_address": "0x1430b3c"
+    },
+    {
+      "function": "top_speed_flight",
+      "args": [
+        -0.5177956819534302
+      ],
+      "native_bits": "c13ead6a",
+      "native_result": -11.917337417602539,
+      "method_address": "0x1430b3c"
+    },
+    {
+      "function": "top_speed_flight",
+      "args": [
+        -0.20790362358093262
+      ],
+      "native_bits": "be97bfe0",
+      "native_result": -0.2963857650756836,
+      "method_address": "0x1430b3c"
+    },
+    {
+      "function": "top_speed_flight",
+      "args": [
+        1.4279764890670776
+      ],
+      "native_bits": "4274324c",
+      "native_result": 61.04911804199219,
+      "method_address": "0x1430b3c"
+    },
+    {
+      "function": "throttle_gain_flight",
+      "args": [
+        -1.0
+      ],
+      "native_bits": "c1c00000",
+      "native_result": -24.0,
+      "method_address": "0x1430b78"
+    },
+    {
+      "function": "throttle_gain_flight",
+      "args": [
+        0.0
+      ],
+      "native_bits": "41100000",
+      "native_result": 9.0,
+      "method_address": "0x1430b78"
+    },
+    {
+      "function": "throttle_gain_flight",
+      "args": [
+        0.125
+      ],
+      "native_bits": "41520000",
+      "native_result": 13.125,
+      "method_address": "0x1430b78"
+    },
+    {
+      "function": "throttle_gain_flight",
+      "args": [
+        0.5
+      ],
+      "native_bits": "41cc0000",
+      "native_result": 25.5,
+      "method_address": "0x1430b78"
+    },
+    {
+      "function": "throttle_gain_flight",
+      "args": [
+        1.0
+      ],
+      "native_bits": "42280000",
+      "native_result": 42.0,
+      "method_address": "0x1430b78"
+    },
+    {
+      "function": "throttle_gain_flight",
+      "args": [
+        1.5
+      ],
+      "native_bits": "426a0000",
+      "native_result": 58.5,
+      "method_address": "0x1430b78"
+    },
+    {
+      "function": "throttle_gain_flight",
+      "args": [
+        0.7154956459999084
+      ],
+      "native_bits": "42027208",
+      "native_result": 32.611358642578125,
+      "method_address": "0x1430b78"
+    },
+    {
+      "function": "throttle_gain_flight",
+      "args": [
+        -1.703635811805725
+      ],
+      "native_bits": "c23ce143",
+      "native_result": -47.2199821472168,
+      "method_address": "0x1430b78"
+    },
+    {
+      "function": "throttle_gain_flight",
+      "args": [
+        -0.014998574741184711
+      ],
+      "native_bits": "410814ac",
+      "native_result": 8.505046844482422,
+      "method_address": "0x1430b78"
+    },
+    {
+      "function": "throttle_gain_flight",
+      "args": [
+        -0.7726411819458008
+      ],
+      "native_bits": "c183fa2e",
+      "native_result": -16.49715805053711,
+      "method_address": "0x1430b78"
+    },
+    {
+      "function": "throttle_gain_flight",
+      "args": [
+        0.4329749345779419
+      ],
+      "native_bits": "41ba4e2e",
+      "native_result": 23.28817367553711,
+      "method_address": "0x1430b78"
+    },
+    {
+      "function": "throttle_gain_flight",
+      "args": [
+        -0.09111345559358597
+      ],
+      "native_bits": "40bfc8c0",
+      "native_result": 5.993255615234375,
+      "method_address": "0x1430b78"
+    },
+    {
+      "function": "throttle_gain_flight",
+      "args": [
+        1.9485962390899658
+      ],
+      "native_bits": "42929b7b",
+      "native_result": 73.30367279052734,
+      "method_address": "0x1430b78"
+    },
+    {
+      "function": "throttle_gain_flight",
+      "args": [
+        -0.791415810585022
+      ],
+      "native_bits": "c188ef0c",
+      "native_result": -17.116722106933594,
+      "method_address": "0x1430b78"
+    },
+    {
+      "function": "throttle_gain_flight",
+      "args": [
+        0.2804564833641052
+      ],
+      "native_bits": "41920a5f",
+      "native_result": 18.255064010620117,
+      "method_address": "0x1430b78"
+    },
+    {
+      "function": "throttle_gain_flight",
+      "args": [
+        0.3327019214630127
+      ],
+      "native_bits": "419fd554",
+      "native_result": 19.979164123535156,
+      "method_address": "0x1430b78"
+    },
+    {
+      "function": "throttle_gain_flight",
+      "args": [
+        -0.9267076849937439
+      ],
+      "native_bits": "c1aca69d",
+      "native_result": -21.58135414123535,
+      "method_address": "0x1430b78"
+    },
+    {
+      "function": "throttle_gain_flight",
+      "args": [
+        -1.9699785709381104
+      ],
+      "native_bits": "c2600984",
+      "native_result": -56.00929260253906,
+      "method_address": "0x1430b78"
+    },
+    {
+      "function": "throttle_gain_flight",
+      "args": [
+        1.4298771619796753
+      ],
+      "native_bits": "4260be69",
+      "native_result": 56.18594741821289,
+      "method_address": "0x1430b78"
+    },
+    {
+      "function": "throttle_gain_flight",
+      "args": [
+        -1.2243926525115967
+      ],
+      "native_bits": "c1fb3d5a",
+      "native_result": -31.404956817626953,
+      "method_address": "0x1430b78"
+    },
+    {
+      "function": "throttle_gain_flight",
+      "args": [
+        0.6579853892326355
+      ],
+      "native_bits": "41f5b549",
+      "native_result": 30.713518142700195,
+      "method_address": "0x1430b78"
+    },
+    {
+      "function": "throttle_gain_flight",
+      "args": [
+        1.0511928796768188
+      ],
+      "native_bits": "422ec1e9",
+      "native_result": 43.68936538696289,
+      "method_address": "0x1430b78"
+    },
+    {
+      "function": "throttle_gain_flight",
+      "args": [
+        0.9080212712287903
+      ],
+      "native_bits": "421bdbdb",
+      "native_result": 38.96470260620117,
+      "method_address": "0x1430b78"
+    },
+    {
+      "function": "throttle_gain_flight",
+      "args": [
+        1.751380443572998
+      ],
+      "native_bits": "42859753",
+      "native_result": 66.7955551147461,
+      "method_address": "0x1430b78"
+    },
+    {
+      "function": "throttle_gain_flight",
+      "args": [
+        -0.4193016588687897
+      ],
+      "native_bits": "c09ac856",
+      "native_result": -4.8369550704956055,
+      "method_address": "0x1430b78"
+    },
+    {
+      "function": "throttle_gain_flight",
+      "args": [
+        0.025940829887986183
+      ],
+      "native_bits": "411db25f",
+      "native_result": 9.856047630310059,
+      "method_address": "0x1430b78"
+    },
+    {
+      "function": "throttle_gain_flight",
+      "args": [
+        1.869943618774414
+      ],
+      "native_bits": "428d6a91",
+      "native_result": 70.70813751220703,
+      "method_address": "0x1430b78"
+    },
+    {
+      "function": "throttle_gain_flight",
+      "args": [
+        0.9271072745323181
+      ],
+      "native_bits": "421e60cf",
+      "native_result": 39.594539642333984,
+      "method_address": "0x1430b78"
+    },
+    {
+      "function": "throttle_gain_flight",
+      "args": [
+        0.7933200001716614
+      ],
+      "native_bits": "420cb7de",
+      "native_result": 35.17955780029297,
+      "method_address": "0x1430b78"
+    },
+    {
+      "function": "throttle_gain_flight",
+      "args": [
+        1.77849280834198
+      ],
+      "native_bits": "4287616a",
+      "native_result": 67.69026184082031,
+      "method_address": "0x1430b78"
+    },
+    {
+      "function": "throttle_gain_flight",
+      "args": [
+        -0.5047308206558228
+      ],
+      "native_bits": "c0f4fee8",
+      "native_result": -7.656116485595703,
+      "method_address": "0x1430b78"
+    },
+    {
+      "function": "throttle_gain_flight",
+      "args": [
+        -0.5938565135002136
+      ],
+      "native_bits": "c1298e66",
+      "native_result": -10.597265243530273,
+      "method_address": "0x1430b78"
+    },
+    {
+      "function": "throttle_gain_flight",
+      "args": [
+        -1.6398558616638184
+      ],
+      "native_bits": "c2347602",
+      "native_result": -45.11524200439453,
+      "method_address": "0x1430b78"
+    },
+    {
+      "function": "throttle_gain_flight",
+      "args": [
+        -0.6832501888275146
+      ],
+      "native_bits": "c158c190",
+      "native_result": -13.547256469726562,
+      "method_address": "0x1430b78"
+    },
+    {
+      "function": "throttle_gain_flight",
+      "args": [
+        1.933355450630188
+      ],
+      "native_bits": "429199fa",
+      "native_result": 72.80073547363281,
+      "method_address": "0x1430b78"
+    },
+    {
+      "function": "throttle_gain_flight",
+      "args": [
+        1.5706877708435059
+      ],
+      "native_bits": "427354ae",
+      "native_result": 60.83269500732422,
+      "method_address": "0x1430b78"
+    },
+    {
+      "function": "throttle_gain_flight",
+      "args": [
+        -1.7801140546798706
+      ],
+      "native_bits": "c246f99d",
+      "native_result": -49.7437629699707,
+      "method_address": "0x1430b78"
+    },
+    {
+      "function": "throttle_gain_flight",
+      "args": [
+        0.7594996094703674
+      ],
+      "native_bits": "42084103",
+      "native_result": 34.0634880065918,
+      "method_address": "0x1430b78"
+    },
+    {
+      "function": "throttle_gain_flight",
+      "args": [
+        1.0102399587631226
+      ],
+      "native_bits": "42295a07",
+      "native_result": 42.33791732788086,
+      "method_address": "0x1430b78"
+    },
+    {
+      "function": "throttle_gain_flight",
+      "args": [
+        0.17608752846717834
+      ],
+      "native_bits": "416cf966",
+      "native_result": 14.810888290405273,
+      "method_address": "0x1430b78"
+    },
+    {
+      "function": "throttle_gain_flight",
+      "args": [
+        0.5727533102035522
+      ],
+      "native_bits": "41df34f6",
+      "native_result": 27.900859832763672,
+      "method_address": "0x1430b78"
+    },
+    {
+      "function": "throttle_gain_flight",
+      "args": [
+        0.43438825011253357
+      ],
+      "native_bits": "41baadb2",
+      "native_result": 23.33481216430664,
+      "method_address": "0x1430b78"
+    },
+    {
+      "function": "throttle_gain_flight",
+      "args": [
+        0.8777598738670349
+      ],
+      "native_bits": "4217dd43",
+      "native_result": 37.9660758972168,
+      "method_address": "0x1430b78"
+    },
+    {
+      "function": "throttle_gain_flight",
+      "args": [
+        1.1273834705352783
+      ],
+      "native_bits": "4238d08b",
+      "native_result": 46.20365524291992,
+      "method_address": "0x1430b78"
+    },
+    {
+      "function": "throttle_gain_flight",
+      "args": [
+        1.5156447887420654
+      ],
+      "native_bits": "426c10ab",
+      "native_result": 59.01627731323242,
+      "method_address": "0x1430b78"
+    },
+    {
+      "function": "throttle_gain_flight",
+      "args": [
+        -1.3718793392181396
+      ],
+      "native_bits": "c211168c",
+      "native_result": -36.27201843261719,
+      "method_address": "0x1430b78"
+    },
+    {
+      "function": "throttle_gain_flight",
+      "args": [
+        -1.6050385236740112
+      ],
+      "native_bits": "c22fdd76",
+      "native_result": -43.966270446777344,
+      "method_address": "0x1430b78"
+    },
+    {
+      "function": "throttle_gain_flight",
+      "args": [
+        -0.5654178857803345
+      ],
+      "native_bits": "c11a8a68",
+      "native_result": -9.658790588378906,
+      "method_address": "0x1430b78"
+    },
+    {
+      "function": "throttle_gain_flight",
+      "args": [
+        -0.10370342433452606
+      ],
+      "native_bits": "40b27d3b",
+      "native_result": 5.577786922454834,
+      "method_address": "0x1430b78"
+    },
+    {
+      "function": "throttle_gain_flight",
+      "args": [
+        -1.1624341011047363
+      ],
+      "native_bits": "c1eae1f2",
+      "native_result": -29.36032485961914,
+      "method_address": "0x1430b78"
+    },
+    {
+      "function": "throttle_gain_flight",
+      "args": [
+        1.8808497190475464
+      ],
+      "native_bits": "428e22d6",
+      "native_result": 71.06803894042969,
+      "method_address": "0x1430b78"
+    },
+    {
+      "function": "throttle_gain_flight",
+      "args": [
+        1.067091464996338
+      ],
+      "native_bits": "4230db28",
+      "native_result": 44.214019775390625,
+      "method_address": "0x1430b78"
+    },
+    {
+      "function": "throttle_gain_flight",
+      "args": [
+        -1.1157881021499634
+      ],
+      "native_bits": "c1de916c",
+      "native_result": -27.821006774902344,
+      "method_address": "0x1430b78"
+    },
+    {
+      "function": "throttle_gain_flight",
+      "args": [
+        -1.0867172479629517
+      ],
+      "native_bits": "c1d6e4b2",
+      "native_result": -26.86166763305664,
+      "method_address": "0x1430b78"
+    },
+    {
+      "function": "throttle_gain_flight",
+      "args": [
+        -0.6748072504997253
+      ],
+      "native_bits": "c1544c58",
+      "native_result": -13.268638610839844,
+      "method_address": "0x1430b78"
+    },
+    {
+      "function": "throttle_gain_flight",
+      "args": [
+        1.8753446340560913
+      ],
+      "native_bits": "428dc5d2",
+      "native_result": 70.88636779785156,
+      "method_address": "0x1430b78"
+    },
+    {
+      "function": "throttle_gain_flight",
+      "args": [
+        -1.3571478128433228
+      ],
+      "native_bits": "c20f24bd",
+      "native_result": -35.7858772277832,
+      "method_address": "0x1430b78"
+    },
+    {
+      "function": "throttle_gain_flight",
+      "args": [
+        1.8358811140060425
+      ],
+      "native_bits": "428b2b0c",
+      "native_result": 69.58407592773438,
+      "method_address": "0x1430b78"
+    },
+    {
+      "function": "throttle_gain_flight",
+      "args": [
+        -0.6840422749519348
+      ],
+      "native_bits": "c1592ca0",
+      "native_result": -13.573394775390625,
+      "method_address": "0x1430b78"
+    },
+    {
+      "function": "throttle_gain_flight",
+      "args": [
+        -1.8446147441864014
+      ],
+      "native_bits": "c24f7d39",
+      "native_result": -51.87228775024414,
+      "method_address": "0x1430b78"
+    },
+    {
+      "function": "throttle_gain_flight",
+      "args": [
+        -0.4938490092754364
+      ],
+      "native_bits": "c0e9812c",
+      "native_result": -7.297018051147461,
+      "method_address": "0x1430b78"
+    },
+    {
+      "function": "throttle_gain_flight",
+      "args": [
+        1.7197697162628174
+      ],
+      "native_bits": "4283813a",
+      "native_result": 65.75239562988281,
+      "method_address": "0x1430b78"
+    },
+    {
+      "function": "throttle_gain_flight",
+      "args": [
+        1.9595046043395996
+      ],
+      "native_bits": "429353ca",
+      "native_result": 73.66365051269531,
+      "method_address": "0x1430b78"
+    },
+    {
+      "function": "throttle_gain_flight",
+      "args": [
+        0.21178553998470306
+      ],
+      "native_bits": "417fd2a0",
+      "native_result": 15.988922119140625,
+      "method_address": "0x1430b78"
+    },
+    {
+      "function": "throttle_gain_flight",
+      "args": [
+        -1.271429419517517
+      ],
+      "native_bits": "c203d425",
+      "native_result": -32.95717239379883,
+      "method_address": "0x1430b78"
+    },
+    {
+      "function": "throttle_gain_flight",
+      "args": [
+        -1.2981599569320679
+      ],
+      "native_bits": "c2075b6c",
+      "native_result": -33.83927917480469,
+      "method_address": "0x1430b78"
+    },
+    {
+      "function": "throttle_gain_flight",
+      "args": [
+        0.1807163506746292
+      ],
+      "native_bits": "416f6b12",
+      "native_result": 14.963640213012695,
+      "method_address": "0x1430b78"
+    },
+    {
+      "function": "throttle_gain_flight",
+      "args": [
+        -0.5177956819534302
+      ],
+      "native_bits": "c1016568",
+      "native_result": -8.087257385253906,
+      "method_address": "0x1430b78"
+    },
+    {
+      "function": "throttle_gain_flight",
+      "args": [
+        -0.20790362358093262
+      ],
+      "native_bits": "4008e854",
+      "native_result": 2.1391801834106445,
+      "method_address": "0x1430b78"
+    },
+    {
+      "function": "throttle_gain_flight",
+      "args": [
+        1.4279764890670776
+      ],
+      "native_bits": "42607e2e",
+      "native_result": 56.12322235107422,
+      "method_address": "0x1430b78"
+    },
+    {
+      "function": "wing_roll_gain",
+      "args": [
+        -1.0
+      ],
+      "native_bits": "bfa00000",
+      "native_result": -1.25,
+      "method_address": "0x14309ac"
+    },
+    {
+      "function": "wing_roll_gain",
+      "args": [
+        0.0
+      ],
+      "native_bits": "00000000",
+      "native_result": 0.0,
+      "method_address": "0x14309ac"
+    },
+    {
+      "function": "wing_roll_gain",
+      "args": [
+        0.125
+      ],
+      "native_bits": "3e200000",
+      "native_result": 0.15625,
+      "method_address": "0x14309ac"
+    },
+    {
+      "function": "wing_roll_gain",
+      "args": [
+        0.5
+      ],
+      "native_bits": "3f200000",
+      "native_result": 0.625,
+      "method_address": "0x14309ac"
+    },
+    {
+      "function": "wing_roll_gain",
+      "args": [
+        1.0
+      ],
+      "native_bits": "3fa00000",
+      "native_result": 1.25,
+      "method_address": "0x14309ac"
+    },
+    {
+      "function": "wing_roll_gain",
+      "args": [
+        1.5
+      ],
+      "native_bits": "3ff00000",
+      "native_result": 1.875,
+      "method_address": "0x14309ac"
+    },
+    {
+      "function": "wing_roll_gain",
+      "args": [
+        0.7154956459999084
+      ],
+      "native_bits": "3f64f567",
+      "native_result": 0.8943695425987244,
+      "method_address": "0x14309ac"
+    },
+    {
+      "function": "wing_roll_gain",
+      "args": [
+        -1.703635811805725
+      ],
+      "native_bits": "c0084a76",
+      "native_result": -2.129544734954834,
+      "method_address": "0x14309ac"
+    },
+    {
+      "function": "wing_roll_gain",
+      "args": [
+        -0.014998574741184711
+      ],
+      "native_bits": "bc9995dd",
+      "native_result": -0.018748218193650246,
+      "method_address": "0x14309ac"
+    },
+    {
+      "function": "wing_roll_gain",
+      "args": [
+        -0.7726411819458008
+      ],
+      "native_bits": "bf773ec4",
+      "native_result": -0.965801477432251,
+      "method_address": "0x14309ac"
+    },
+    {
+      "function": "wing_roll_gain",
+      "args": [
+        0.4329749345779419
+      ],
+      "native_bits": "3f0a8d4e",
+      "native_result": 0.541218638420105,
+      "method_address": "0x14309ac"
+    },
+    {
+      "function": "wing_roll_gain",
+      "args": [
+        -0.09111345559358597
+      ],
+      "native_bits": "bde9401d",
+      "native_result": -0.11389181762933731,
+      "method_address": "0x14309ac"
+    },
+    {
+      "function": "wing_roll_gain",
+      "args": [
+        1.9485962390899658
+      ],
+      "native_bits": "401be340",
+      "native_result": 2.4357452392578125,
+      "method_address": "0x14309ac"
+    },
+    {
+      "function": "wing_roll_gain",
+      "args": [
+        -0.791415810585022
+      ],
+      "native_bits": "bf7d40c8",
+      "native_result": -0.9892697334289551,
+      "method_address": "0x14309ac"
+    },
+    {
+      "function": "wing_roll_gain",
+      "args": [
+        0.2804564833641052
+      ],
+      "native_bits": "3eb37dfe",
+      "native_result": 0.3505706191062927,
+      "method_address": "0x14309ac"
+    },
+    {
+      "function": "wing_roll_gain",
+      "args": [
+        0.3327019214630127
+      ],
+      "native_bits": "3ed4ede2",
+      "native_result": 0.41587740182876587,
+      "method_address": "0x14309ac"
+    },
+    {
+      "function": "wing_roll_gain",
+      "args": [
+        -0.9267076849937439
+      ],
+      "native_bits": "bf9445f2",
+      "native_result": -1.1583845615386963,
+      "method_address": "0x14309ac"
+    },
+    {
+      "function": "wing_roll_gain",
+      "args": [
+        -1.9699785709381104
+      ],
+      "native_bits": "c01d9929",
+      "native_result": -2.462473154067993,
+      "method_address": "0x14309ac"
+    },
+    {
+      "function": "wing_roll_gain",
+      "args": [
+        1.4298771619796753
+      ],
+      "native_bits": "3fe4c7c5",
+      "native_result": 1.7873464822769165,
+      "method_address": "0x14309ac"
+    },
+    {
+      "function": "wing_roll_gain",
+      "args": [
+        -1.2243926525115967
+      ],
+      "native_bits": "bfc3e720",
+      "native_result": -1.5304908752441406,
+      "method_address": "0x14309ac"
+    },
+    {
+      "function": "wing_roll_gain",
+      "args": [
+        0.6579853892326355
+      ],
+      "native_bits": "3f528e2a",
+      "native_result": 0.8224817514419556,
+      "method_address": "0x14309ac"
+    },
+    {
+      "function": "wing_roll_gain",
+      "args": [
+        1.0511928796768188
+      ],
+      "native_bits": "3fa830dc",
+      "native_result": 1.3139910697937012,
+      "method_address": "0x14309ac"
+    },
+    {
+      "function": "wing_roll_gain",
+      "args": [
+        0.9080212712287903
+      ],
+      "native_bits": "3f91488d",
+      "native_result": 1.1350265741348267,
+      "method_address": "0x14309ac"
+    },
+    {
+      "function": "wing_roll_gain",
+      "args": [
+        1.751380443572998
+      ],
+      "native_bits": "400c1c46",
+      "native_result": 2.189225673675537,
+      "method_address": "0x14309ac"
+    },
+    {
+      "function": "wing_roll_gain",
+      "args": [
+        -0.4193016588687897
+      ],
+      "native_bits": "bf062d31",
+      "native_result": -0.5241270661354065,
+      "method_address": "0x14309ac"
+    },
+    {
+      "function": "wing_roll_gain",
+      "args": [
+        0.025940829887986183
+      ],
+      "native_bits": "3d04d12a",
+      "native_result": 0.03242603689432144,
+      "method_address": "0x14309ac"
+    },
+    {
+      "function": "wing_roll_gain",
+      "args": [
+        1.869943618774414
+      ],
+      "native_bits": "40159872",
+      "native_result": 2.3374295234680176,
+      "method_address": "0x14309ac"
+    },
+    {
+      "function": "wing_roll_gain",
+      "args": [
+        0.9271072745323181
+      ],
+      "native_bits": "3f945650",
+      "native_result": 1.158884048461914,
+      "method_address": "0x14309ac"
+    },
+    {
+      "function": "wing_roll_gain",
+      "args": [
+        0.7933200001716614
+      ],
+      "native_bits": "3f7ddcc6",
+      "native_result": 0.9916499853134155,
+      "method_address": "0x14309ac"
+    },
+    {
+      "function": "wing_roll_gain",
+      "args": [
+        1.77849280834198
+      ],
+      "native_bits": "400e4788",
+      "native_result": 2.223115921020508,
+      "method_address": "0x14309ac"
+    },
+    {
+      "function": "wing_roll_gain",
+      "args": [
+        -0.5047308206558228
+      ],
+      "native_bits": "bf21838c",
+      "native_result": -0.630913496017456,
+      "method_address": "0x14309ac"
+    },
+    {
+      "function": "wing_roll_gain",
+      "args": [
+        -0.5938565135002136
+      ],
+      "native_bits": "bf3e08ba",
+      "native_result": -0.7423206567764282,
+      "method_address": "0x14309ac"
+    },
+    {
+      "function": "wing_roll_gain",
+      "args": [
+        -1.6398558616638184
+      ],
+      "native_bits": "c0033040",
+      "native_result": -2.0498199462890625,
+      "method_address": "0x14309ac"
+    },
+    {
+      "function": "wing_roll_gain",
+      "args": [
+        -0.6832501888275146
+      ],
+      "native_bits": "bf5aa3db",
+      "native_result": -0.8540627360343933,
+      "method_address": "0x14309ac"
+    },
+    {
+      "function": "wing_roll_gain",
+      "args": [
+        1.933355450630188
+      ],
+      "native_bits": "401aab1f",
+      "native_result": 2.416694402694702,
+      "method_address": "0x14309ac"
+    },
+    {
+      "function": "wing_roll_gain",
+      "args": [
+        1.5706877708435059
+      ],
+      "native_bits": "3ffb4f5f",
+      "native_result": 1.9633597135543823,
+      "method_address": "0x14309ac"
+    },
+    {
+      "function": "wing_roll_gain",
+      "args": [
+        -1.7801140546798706
+      ],
+      "native_bits": "c00e68bc",
+      "native_result": -2.225142478942871,
+      "method_address": "0x14309ac"
+    },
+    {
+      "function": "wing_roll_gain",
+      "args": [
+        0.7594996094703674
+      ],
+      "native_bits": "3f730a35",
+      "native_result": 0.9493744969367981,
+      "method_address": "0x14309ac"
+    },
+    {
+      "function": "wing_roll_gain",
+      "args": [
+        1.0102399587631226
+      ],
+      "native_bits": "3fa1a36e",
+      "native_result": 1.2627999782562256,
+      "method_address": "0x14309ac"
+    },
+    {
+      "function": "wing_roll_gain",
+      "args": [
+        0.17608752846717834
+      ],
+      "native_bits": "3e61645c",
+      "native_result": 0.22010940313339233,
+      "method_address": "0x14309ac"
+    },
+    {
+      "function": "wing_roll_gain",
+      "args": [
+        0.5727533102035522
+      ],
+      "native_bits": "3f3747f4",
+      "native_result": 0.7159416675567627,
+      "method_address": "0x14309ac"
+    },
+    {
+      "function": "wing_roll_gain",
+      "args": [
+        0.43438825011253357
+      ],
+      "native_bits": "3f0b0116",
+      "native_result": 0.5429853200912476,
+      "method_address": "0x14309ac"
+    },
+    {
+      "function": "wing_roll_gain",
+      "args": [
+        0.8777598738670349
+      ],
+      "native_bits": "3f8c710b",
+      "native_result": 1.09719979763031,
+      "method_address": "0x14309ac"
+    },
+    {
+      "function": "wing_roll_gain",
+      "args": [
+        1.1273834705352783
+      ],
+      "native_bits": "3fb461a0",
+      "native_result": 1.4092292785644531,
+      "method_address": "0x14309ac"
+    },
+    {
+      "function": "wing_roll_gain",
+      "args": [
+        1.5156447887420654
+      ],
+      "native_bits": "3ff280d0",
+      "native_result": 1.8945560455322266,
+      "method_address": "0x14309ac"
+    },
+    {
+      "function": "wing_roll_gain",
+      "args": [
+        -1.3718793392181396
+      ],
+      "native_bits": "bfdb802e",
+      "native_result": -1.7148492336273193,
+      "method_address": "0x14309ac"
+    },
+    {
+      "function": "wing_roll_gain",
+      "args": [
+        -1.6050385236740112
+      ],
+      "native_bits": "c0006730",
+      "native_result": -2.006298065185547,
+      "method_address": "0x14309ac"
+    },
+    {
+      "function": "wing_roll_gain",
+      "args": [
+        -0.5654178857803345
+      ],
+      "native_bits": "bf34ef08",
+      "native_result": -0.7067723274230957,
+      "method_address": "0x14309ac"
+    },
+    {
+      "function": "wing_roll_gain",
+      "args": [
+        -0.10370342433452606
+      ],
+      "native_bits": "be04bd8a",
+      "native_result": -0.12962928414344788,
+      "method_address": "0x14309ac"
+    },
+    {
+      "function": "wing_roll_gain",
+      "args": [
+        -1.1624341011047363
+      ],
+      "native_bits": "bfb9fd4d",
+      "native_result": -1.4530426263809204,
+      "method_address": "0x14309ac"
+    },
+    {
+      "function": "wing_roll_gain",
+      "args": [
+        1.8808497190475464
+      ],
+      "native_bits": "401677cd",
+      "native_result": 2.351062059402466,
+      "method_address": "0x14309ac"
+    },
+    {
+      "function": "wing_roll_gain",
+      "args": [
+        1.067091464996338
+      ],
+      "native_bits": "3faabc11",
+      "native_result": 1.3338643312454224,
+      "method_address": "0x14309ac"
+    },
+    {
+      "function": "wing_roll_gain",
+      "args": [
+        -1.1157881021499634
+      ],
+      "native_bits": "bfb286ae",
+      "native_result": -1.3947350978851318,
+      "method_address": "0x14309ac"
+    },
+    {
+      "function": "wing_roll_gain",
+      "args": [
+        -1.0867172479629517
+      ],
+      "native_bits": "bfaddff0",
+      "native_result": -1.3583965301513672,
+      "method_address": "0x14309ac"
+    },
+    {
+      "function": "wing_roll_gain",
+      "args": [
+        -0.6748072504997253
+      ],
+      "native_bits": "bf57f036",
+      "native_result": -0.8435090780258179,
+      "method_address": "0x14309ac"
+    },
+    {
+      "function": "wing_roll_gain",
+      "args": [
+        1.8753446340560913
+      ],
+      "native_bits": "4016070f",
+      "native_result": 2.3441808223724365,
+      "method_address": "0x14309ac"
+    },
+    {
+      "function": "wing_roll_gain",
+      "args": [
+        -1.3571478128433228
+      ],
+      "native_bits": "bfd924c6",
+      "native_result": -1.696434736251831,
+      "method_address": "0x14309ac"
+    },
+    {
+      "function": "wing_roll_gain",
+      "args": [
+        1.8358811140060425
+      ],
+      "native_bits": "4012ded8",
+      "native_result": 2.294851303100586,
+      "method_address": "0x14309ac"
+    },
+    {
+      "function": "wing_roll_gain",
+      "args": [
+        -0.6840422749519348
+      ],
+      "native_bits": "bf5ae4be",
+      "native_result": -0.8550528287887573,
+      "method_address": "0x14309ac"
+    },
+    {
+      "function": "wing_roll_gain",
+      "args": [
+        -1.8446147441864014
+      ],
+      "native_bits": "c01391b6",
+      "native_result": -2.3057684898376465,
+      "method_address": "0x14309ac"
+    },
+    {
+      "function": "wing_roll_gain",
+      "args": [
+        -0.4938490092754364
+      ],
+      "native_bits": "bf1e081c",
+      "native_result": -0.6173112392425537,
+      "method_address": "0x14309ac"
+    },
+    {
+      "function": "wing_roll_gain",
+      "args": [
+        1.7197697162628174
+      ],
+      "native_bits": "400994e2",
+      "native_result": 2.149712085723877,
+      "method_address": "0x14309ac"
+    },
+    {
+      "function": "wing_roll_gain",
+      "args": [
+        1.9595046043395996
+      ],
+      "native_bits": "401cc2a8",
+      "native_result": 2.449380874633789,
+      "method_address": "0x14309ac"
+    },
+    {
+      "function": "wing_roll_gain",
+      "args": [
+        0.21178553998470306
+      ],
+      "native_bits": "3e878af1",
+      "native_result": 0.26473191380500793,
+      "method_address": "0x14309ac"
+    },
+    {
+      "function": "wing_roll_gain",
+      "args": [
+        -1.271429419517517
+      ],
+      "native_bits": "bfcb6dc0",
+      "native_result": -1.5892868041992188,
+      "method_address": "0x14309ac"
+    },
+    {
+      "function": "wing_roll_gain",
+      "args": [
+        -1.2981599569320679
+      ],
+      "native_bits": "bfcfb4a2",
+      "native_result": -1.6226999759674072,
+      "method_address": "0x14309ac"
+    },
+    {
+      "function": "wing_roll_gain",
+      "args": [
+        0.1807163506746292
+      ],
+      "native_bits": "3e675122",
+      "native_result": 0.22589543461799622,
+      "method_address": "0x14309ac"
+    },
+    {
+      "function": "wing_roll_gain",
+      "args": [
+        -0.5177956819534302
+      ],
+      "native_bits": "bf25b1d2",
+      "native_result": -0.6472445726394653,
+      "method_address": "0x14309ac"
+    },
+    {
+      "function": "wing_roll_gain",
+      "args": [
+        -0.20790362358093262
+      ],
+      "native_bits": "be850eee",
+      "native_result": -0.25987952947616577,
+      "method_address": "0x14309ac"
+    },
+    {
+      "function": "wing_roll_gain",
+      "args": [
+        1.4279764890670776
+      ],
+      "native_bits": "3fe479eb",
+      "native_result": 1.7849706411361694,
+      "method_address": "0x14309ac"
+    },
+    {
+      "function": "compute_drag",
+      "args": [
+        6,
+        6
+      ],
+      "native_bits": "3f666666",
+      "native_result": 0.8999999761581421,
+      "method_address": "0x1430a4c"
+    },
+    {
+      "function": "compute_drag",
+      "args": [
+        36,
+        24
+      ],
+      "native_bits": "3f19999a",
+      "native_result": 0.6000000238418579,
+      "method_address": "0x1430a4c"
+    },
+    {
+      "function": "compute_drag",
+      "args": [
+        45,
+        42
+      ],
+      "native_bits": "3f570a3d",
+      "native_result": 0.8399999737739563,
+      "method_address": "0x1430a4c"
+    },
+    {
+      "function": "compute_drag",
+      "args": [
+        12,
+        0
+      ],
+      "native_bits": "00000000",
+      "native_result": 0.0,
+      "method_address": "0x1430a4c"
+    },
+    {
+      "function": "compute_drag",
+      "args": [
+        -6,
+        6
+      ],
+      "native_bits": "bf666666",
+      "native_result": -0.8999999761581421,
+      "method_address": "0x1430a4c"
+    },
+    {
+      "function": "compute_drag",
+      "args": [
+        89.95609283447266,
+        -38.241737365722656
+      ],
+      "native_bits": "bec3e4ac",
+      "native_result": -0.3826040029525757,
+      "method_address": "0x1430a4c"
+    },
+    {
+      "function": "compute_drag",
+      "args": [
+        101.38426208496094,
+        -53.794193267822266
+      ],
+      "native_bits": "bef47fc7",
+      "native_result": -0.4775373637676239,
+      "method_address": "0x1430a4c"
+    },
+    {
+      "function": "compute_drag",
+      "args": [
+        137.33290100097656,
+        17.554874420166016
+      ],
+      "native_bits": "3deb9c6b",
+      "native_result": 0.11504443734884262,
+      "method_address": "0x1430a4c"
+    },
+    {
+      "function": "compute_drag",
+      "args": [
+        173.4906463623047,
+        -35.46134948730469
+      ],
+      "native_bits": "be3c5fd2",
+      "native_result": -0.18395927548408508,
+      "method_address": "0x1430a4c"
+    },
+    {
+      "function": "compute_drag",
+      "args": [
+        54.92969512939453,
+        -7.952744007110596
+      ],
+      "native_bits": "be056dfc",
+      "native_result": -0.13030236959457397,
+      "method_address": "0x1430a4c"
+    },
+    {
+      "function": "compute_drag",
+      "args": [
+        172.46730041503906,
+        23.890544891357422
+      ],
+      "native_bits": "3dff52f6",
+      "native_result": 0.12466995418071747,
+      "method_address": "0x1430a4c"
+    },
+    {
+      "function": "compute_drag",
+      "args": [
+        101.65320587158203,
+        -93.67414855957031
+      ],
+      "native_bits": "bf5450b2",
+      "native_result": -0.82935631275177,
+      "method_address": "0x1430a4c"
+    },
+    {
+      "function": "compute_drag",
+      "args": [
+        85.130859375,
+        -1.8482292890548706
+      ],
+      "native_bits": "bca0111a",
+      "native_result": -0.019539404660463333,
+      "method_address": "0x1430a4c"
+    },
+    {
+      "function": "compute_drag",
+      "args": [
+        183.23683166503906,
+        -10.288237571716309
+      ],
+      "native_bits": "bd4efb28",
+      "native_result": -0.05053249001502991,
+      "method_address": "0x1430a4c"
+    },
+    {
+      "function": "compute_drag",
+      "args": [
+        17.2322998046875,
+        -24.530189514160156
+      ],
+      "native_bits": "bfa3fcbe",
+      "native_result": -1.2811505794525146,
+      "method_address": "0x1430a4c"
+    },
+    {
+      "function": "compute_drag",
+      "args": [
+        134.2752685546875,
+        23.72310447692871
+      ],
+      "native_bits": "3e22d2e6",
+      "native_result": 0.15900763869285583,
+      "method_address": "0x1430a4c"
+    },
+    {
+      "function": "compute_drag",
+      "args": [
+        110.48239135742188,
+        2.590975284576416
+      ],
+      "native_bits": "3cace72e",
+      "native_result": 0.021106328815221786,
+      "method_address": "0x1430a4c"
+    },
+    {
+      "function": "compute_drag",
+      "args": [
+        79.82015228271484,
+        -90.70182037353516
+      ],
+      "native_bits": "bf82e7a8",
+      "native_result": -1.0226945877075195,
+      "method_address": "0x1430a4c"
+    },
+    {
+      "function": "compute_drag",
+      "args": [
+        148.33140563964844,
+        -56.43842697143555
+      ],
+      "native_bits": "beaf5446",
+      "native_result": -0.34243983030319214,
+      "method_address": "0x1430a4c"
+    },
+    {
+      "function": "compute_drag",
+      "args": [
+        170.14190673828125,
+        70.61332702636719
+      ],
+      "native_bits": "3ebf3e77",
+      "native_result": 0.37352344393730164,
+      "method_address": "0x1430a4c"
+    },
+    {
+      "function": "compute_drag",
+      "args": [
+        165.1805419921875,
+        15.898456573486328
+      ],
+      "native_bits": "3db167f6",
+      "native_result": 0.08662407100200653,
+      "method_address": "0x1430a4c"
+    },
+    {
+      "function": "compute_drag",
+      "args": [
+        187.9624481201172,
+        -56.24219512939453
+      ],
+      "native_bits": "be89e179",
+      "native_result": -0.26929834485054016,
+      "method_address": "0x1430a4c"
+    },
+    {
+      "function": "compute_drag",
+      "args": [
+        118.46537780761719,
+        -45.81830596923828
+      ],
+      "native_bits": "beb238b2",
+      "native_result": -0.348088800907135,
+      "method_address": "0x1430a4c"
+    },
+    {
+      "function": "compute_drag",
+      "args": [
+        191.04136657714844,
+        51.1754264831543
+      ],
+      "native_bits": "3e76dfe9",
+      "native_result": 0.24108852446079254,
+      "method_address": "0x1430a4c"
+    },
+    {
+      "function": "compute_drag",
+      "args": [
+        39.81300354003906,
+        78.40131378173828
+      ],
+      "native_bits": "3fe2db37",
+      "native_result": 1.7723149061203003,
+      "method_address": "0x1430a4c"
+    },
+    {
+      "function": "compute_drag",
+      "args": [
+        163.4791717529297,
+        -56.359519958496094
+      ],
+      "native_bits": "be9edc6b",
+      "native_result": -0.3102754056453705,
+      "method_address": "0x1430a4c"
+    },
+    {
+      "function": "compute_drag",
+      "args": [
+        116.7596206665039,
+        -90.46742248535156
+      ],
+      "native_bits": "bf32849b",
+      "native_result": -0.6973358988761902,
+      "method_address": "0x1430a4c"
+    },
+    {
+      "function": "compute_drag",
+      "args": [
+        114.68880462646484,
+        89.84059143066406
+      ],
+      "native_bits": "3f347b68",
+      "native_result": 0.7050080299377441,
+      "method_address": "0x1430a4c"
+    },
+    {
+      "function": "compute_drag",
+      "args": [
+        174.68350219726562,
+        -62.05552673339844
+      ],
+      "native_bits": "bea3b277",
+      "native_result": -0.31972095370292664,
+      "method_address": "0x1430a4c"
+    },
+    {
+      "function": "compute_drag",
+      "args": [
+        167.39488220214844,
+        44.547218322753906
+      ],
+      "native_bits": "3e7541b7",
+      "native_result": 0.2395084947347641,
+      "method_address": "0x1430a4c"
+    },
+    {
+      "function": "compute_drag",
+      "args": [
+        49.07443618774414,
+        -78.51709747314453
+      ],
+      "native_bits": "bfb850b8",
+      "native_result": -1.4399633407592773,
+      "method_address": "0x1430a4c"
+    },
+    {
+      "function": "compute_drag",
+      "args": [
+        177.0061798095703,
+        -85.75653076171875
+      ],
+      "native_bits": "bedf3ff9",
+      "native_result": -0.4360349476337433,
+      "method_address": "0x1430a4c"
+    },
+    {
+      "function": "compute_drag",
+      "args": [
+        184.35826110839844,
+        86.59034729003906
+      ],
+      "native_bits": "3ed86e52",
+      "native_result": 0.4227166771888733,
+      "method_address": "0x1430a4c"
+    },
+    {
+      "function": "compute_drag",
+      "args": [
+        91.8069076538086,
+        -38.51224899291992
+      ],
+      "native_bits": "bec14d46",
+      "native_result": -0.3775426745414734,
+      "method_address": "0x1430a4c"
+    },
+    {
+      "function": "compute_drag",
+      "args": [
+        80.87369537353516,
+        81.77590942382812
+      ],
+      "native_bits": "3f68f866",
+      "native_result": 0.9100402593612671,
+      "method_address": "0x1430a4c"
+    },
+    {
+      "function": "compute_drag",
+      "args": [
+        98.36148834228516,
+        24.737266540527344
+      ],
+      "native_bits": "3e67c6be",
+      "native_result": 0.22634407877922058,
+      "method_address": "0x1430a4c"
+    },
+    {
+      "function": "compute_drag",
+      "args": [
+        67.50344848632812,
+        -71.69319915771484
+      ],
+      "native_bits": "bf74b345",
+      "native_result": -0.955860435962677,
+      "method_address": "0x1430a4c"
+    },
+    {
+      "function": "compute_drag",
+      "args": [
+        199.4459686279297,
+        51.40377426147461
+      ],
+      "native_bits": "3e6d86ce",
+      "native_result": 0.23195955157279968,
+      "method_address": "0x1430a4c"
+    },
+    {
+      "function": "compute_drag",
+      "args": [
+        71.32646179199219,
+        -64.02680206298828
+      ],
+      "native_bits": "bf4ed20d",
+      "native_result": -0.8078926205635071,
+      "method_address": "0x1430a4c"
+    },
+    {
+      "function": "compute_drag",
+      "args": [
+        157.92092895507812,
+        72.67217254638672
+      ],
+      "native_bits": "3ed40d21",
+      "native_result": 0.41416266560554504,
+      "method_address": "0x1430a4c"
+    },
+    {
+      "function": "compute_drag",
+      "args": [
+        28.12950325012207,
+        13.463508605957031
+      ],
+      "native_bits": "3edc8d02",
+      "native_result": 0.430763304233551,
+      "method_address": "0x1430a4c"
+    },
+    {
+      "function": "compute_drag",
+      "args": [
+        64.91313934326172,
+        13.482948303222656
+      ],
+      "native_bits": "3e3f6c5b",
+      "native_result": 0.18693678081035614,
+      "method_address": "0x1430a4c"
+    },
+    {
+      "function": "compute_drag",
+      "args": [
+        12.156994819641113,
+        0.24768376350402832
+      ],
+      "native_bits": "3c963632",
+      "native_result": 0.01833638921380043,
+      "method_address": "0x1430a4c"
+    },
+    {
+      "function": "compute_drag",
+      "args": [
+        4.507381439208984,
+        -56.51271438598633
+      ],
+      "native_bits": "c1348b66",
+      "native_result": -11.284032821655273,
+      "method_address": "0x1430a4c"
+    },
+    {
+      "function": "compute_drag",
+      "args": [
+        99.71295928955078,
+        58.68726348876953
+      ],
+      "native_bits": "3f079acd",
+      "native_result": 0.529705822467804,
+      "method_address": "0x1430a4c"
+    },
+    {
+      "function": "compute_drag",
+      "args": [
+        109.16073608398438,
+        -19.892234802246094
+      ],
+      "native_bits": "be27f12e",
+      "native_result": -0.16400596499443054,
+      "method_address": "0x1430a4c"
+    },
+    {
+      "function": "compute_drag",
+      "args": [
+        18.114959716796875,
+        18.007352828979492
+      ],
+      "native_bits": "3f650808",
+      "native_result": 0.8946537971496582,
+      "method_address": "0x1430a4c"
+    },
+    {
+      "function": "compute_drag",
+      "args": [
+        67.40166473388672,
+        17.682289123535156
+      ],
+      "native_bits": "3e71c640",
+      "native_result": 0.23610782623291016,
+      "method_address": "0x1430a4c"
+    },
+    {
+      "function": "compute_drag",
+      "args": [
+        19.52945899963379,
+        -93.26412963867188
+      ],
+      "native_bits": "c0898942",
+      "native_result": -4.298005104064941,
+      "method_address": "0x1430a4c"
+    },
+    {
+      "function": "compute_drag",
+      "args": [
+        87.65838623046875,
+        2.283886671066284
+      ],
+      "native_bits": "3cc01809",
+      "native_result": 0.023448960855603218,
+      "method_address": "0x1430a4c"
+    },
+    {
+      "function": "compute_drag",
+      "args": [
+        78.18135833740234,
+        84.41790771484375
+      ],
+      "native_bits": "3f78c772",
+      "native_result": 0.9717932939529419,
+      "method_address": "0x1430a4c"
+    },
+    {
+      "function": "compute_drag",
+      "args": [
+        122.28392028808594,
+        90.85614776611328
+      ],
+      "native_bits": "3f2b2f89",
+      "native_result": 0.6686940789222717,
+      "method_address": "0x1430a4c"
+    },
+    {
+      "function": "compute_drag",
+      "args": [
+        41.86260223388672,
+        -71.13377380371094
+      ],
+      "native_bits": "bfc3c00a",
+      "native_result": -1.5292980670928955,
+      "method_address": "0x1430a4c"
+    },
+    {
+      "function": "compute_drag",
+      "args": [
+        164.54452514648438,
+        10.001152992248535
+      ],
+      "native_bits": "3d600ffd",
+      "native_result": 0.054702747613191605,
+      "method_address": "0x1430a4c"
+    },
+    {
+      "function": "compute_drag",
+      "args": [
+        61.124141693115234,
+        -1.7626315355300903
+      ],
+      "native_bits": "bcd49bda",
+      "native_result": -0.025953222066164017,
+      "method_address": "0x1430a4c"
+    },
+    {
+      "function": "compute_drag",
+      "args": [
+        20.64973258972168,
+        17.065759658813477
+      ],
+      "native_bits": "3f3e6966",
+      "native_result": 0.7437957525253296,
+      "method_address": "0x1430a4c"
+    },
+    {
+      "function": "compute_drag",
+      "args": [
+        166.67906188964844,
+        -89.81594848632812
+      ],
+      "native_bits": "bef84dfe",
+      "native_result": -0.4849700331687927,
+      "method_address": "0x1430a4c"
+    },
+    {
+      "function": "compute_drag",
+      "args": [
+        87.43647766113281,
+        -65.66856384277344
+      ],
+      "native_bits": "bf2d0a52",
+      "native_result": -0.6759387254714966,
+      "method_address": "0x1430a4c"
+    },
+    {
+      "function": "compute_drag",
+      "args": [
+        94.7398910522461,
+        -21.954744338989258
+      ],
+      "native_bits": "be5591a2",
+      "native_result": -0.20856335759162903,
+      "method_address": "0x1430a4c"
+    },
+    {
+      "function": "compute_drag",
+      "args": [
+        10.697061538696289,
+        23.608816146850586
+      ],
+      "native_bits": "3ffe402e",
+      "native_result": 1.9863336086273193,
+      "method_address": "0x1430a4c"
+    },
+    {
+      "function": "compute_drag",
+      "args": [
+        51.19195556640625,
+        7.679035186767578
+      ],
+      "native_bits": "3e0a3e8e",
+      "native_result": 0.13500425219535828,
+      "method_address": "0x1430a4c"
+    },
+    {
+      "function": "compute_drag",
+      "args": [
+        41.59113311767578,
+        48.14014434814453
+      ],
+      "native_bits": "3f8556ef",
+      "native_result": 1.0417155027389526,
+      "method_address": "0x1430a4c"
+    },
+    {
+      "function": "compute_drag",
+      "args": [
+        163.83226013183594,
+        88.95830535888672
+      ],
+      "native_bits": "3efa3501",
+      "native_result": 0.48868563771247864,
+      "method_address": "0x1430a4c"
+    },
+    {
+      "function": "compute_drag",
+      "args": [
+        99.9134521484375,
+        -7.393044948577881
+      ],
+      "native_bits": "bd8862fb",
+      "native_result": -0.06659504026174545,
+      "method_address": "0x1430a4c"
+    },
+    {
+      "function": "compute_drag",
+      "args": [
+        19.647520065307617,
+        44.73525619506836
+      ],
+      "native_bits": "4003261f",
+      "native_result": 2.049201726913452,
+      "method_address": "0x1430a4c"
+    },
+    {
+      "function": "compute_drag",
+      "args": [
+        17.697237014770508,
+        37.08144760131836
+      ],
+      "native_bits": "3ff1619e",
+      "native_result": 1.885791540145874,
+      "method_address": "0x1430a4c"
+    },
+    {
+      "function": "compute_drag",
+      "args": [
+        184.9801025390625,
+        -70.8293228149414
+      ],
+      "native_bits": "beb07100",
+      "native_result": -0.34461212158203125,
+      "method_address": "0x1430a4c"
+    },
+    {
+      "function": "compute_drag",
+      "args": [
+        175.729248046875,
+        46.59463882446289
+      ],
+      "native_bits": "3e745cc5",
+      "native_result": 0.2386351376771927,
+      "method_address": "0x1430a4c"
+    },
+    {
+      "function": "compute_drag",
+      "args": [
+        138.83004760742188,
+        -60.014530181884766
+      ],
+      "native_bits": "bec732bd",
+      "native_result": -0.3890589773654938,
+      "method_address": "0x1430a4c"
+    },
+    {
+      "function": "compute_drag",
+      "args": [
+        172.43714904785156,
+        93.28142547607422
+      ],
+      "native_bits": "3ef9461e",
+      "native_result": 0.48686307668685913,
+      "method_address": "0x1430a4c"
+    },
+    {
+      "function": "compute_drag",
+      "args": [
+        91.93399810791016,
+        5.262630939483643
+      ],
+      "native_bits": "3d5305d1",
+      "native_result": 0.05151921883225441,
+      "method_address": "0x1430a4c"
+    },
+    {
+      "function": "compute_drag",
+      "args": [
+        180.9752960205078,
+        -67.18287658691406
+      ],
+      "native_bits": "beab0fb1",
+      "native_result": -0.33410409092903137,
+      "method_address": "0x1430a4c"
+    },
+    {
+      "function": "compute_drag",
+      "args": [
+        125.84505462646484,
+        84.05384826660156
+      ],
+      "native_bits": "3f19e341",
+      "native_result": 0.6011238694190979,
+      "method_address": "0x1430a4c"
+    },
+    {
+      "function": "compute_drag",
+      "args": [
+        163.4672393798828,
+        -31.723012924194336
+      ],
+      "native_bits": "be32d94e",
+      "native_result": -0.17465707659721375,
+      "method_address": "0x1430a4c"
+    },
+    {
+      "function": "compute_drag",
+      "args": [
+        41.33945846557617,
+        72.3765640258789
+      ],
+      "native_bits": "3fc9b0cb",
+      "native_result": 1.5757077932357788,
+      "method_address": "0x1430a4c"
+    }
+  ]
+}

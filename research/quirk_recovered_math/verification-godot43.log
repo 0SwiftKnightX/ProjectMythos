@@ -1,0 +1,3 @@
+Godot Engine v4.3.stable.official.77dcf97d8 - https://godotengine.org
+
+{"bit_exact_passes":425,"failures":[],"godot_version":{"build":"official","hash":"77dcf97d82cbfe4e4615475fa52ca03da645dbd8","hex":262912,"major":4,"minor":3,"patch":0,"status":"stable","string":"4.3-stable (official)","timestamp":0},"native_vector_cases":425,"scope":"six recovered numerical methods; not complete gameplay or visual fidelity"}

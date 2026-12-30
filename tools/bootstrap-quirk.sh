@@ -13,7 +13,7 @@ if [[ "${MYTHOS_SKIP_APT:-0}" != 1 ]]; then
 fi
 for required in python3 curl unzip tar jq java; do command -v "$required" >/dev/null; done
 python3 -m venv "$mythos_root/venv"
-"$mythos_root/venv/bin/python" -m pip install --disable-pip-version-check UnityPy==1.26.2 pyelftools capstone
+"$mythos_root/venv/bin/python" -m pip install --disable-pip-version-check UnityPy==1.26.2 pyelftools==0.33 capstone==5.0.9
 install_release() {
   local repo="$1" tag="$2" pattern="$3" dest="$4" metadata selection name url digest archive
   metadata="$mythos_root/manifests/$dest-release.json"
