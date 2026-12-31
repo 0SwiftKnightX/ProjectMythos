@@ -1,0 +1,15 @@
+{
+  "authentication": {
+    "mode": "local",
+    "username": "admin",
+    "password": "admin",
+    "role": "administrator",
+    "development_only": true
+  },
+  "network": {
+    "internet_required": false,
+    "cloud_services": false,
+    "telemetry": false,
+    "lan_multiplayer_optional": true
+  }
+}

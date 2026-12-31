@@ -1,0 +1,209 @@
+{
+  "source_apk_sha256": "998d2cb3e5918d3c8ba03ba7fea29fcf8f542861e08fe56fada354293e73fa0c",
+  "finished_utc": "2026-12-31T00:47:13.614623+00:00",
+  "milestone": "Original-scene inspection",
+  "complete_gameplay_port": false,
+  "build_targets_completed": true,
+  "stages": {
+    "source_integrity": {
+      "status": "passed",
+      "elapsed_seconds": 0.283
+    },
+    "extract_apk": {
+      "status": "passed",
+      "elapsed_seconds": 1.378
+    },
+    "export_toolchain": {
+      "status": "passed",
+      "elapsed_seconds": 11.178,
+      "log_sha256": "c9ebd99d7d62ed821299db022a843585c4d4371e1b74750136708f0b10884c97"
+    },
+    "native_metadata": {
+      "status": "passed",
+      "elapsed_seconds": 1.541
+    },
+    "visual_recovery": {
+      "status": "partial",
+      "elapsed_seconds": 4.99,
+      "log_sha256": "94ad2adc747051d80ea8c8f422d98886ef7efeecf6b40da05829e195009ac7d6",
+      "references": 350547
+    },
+    "custom_components": {
+      "status": "partial",
+      "elapsed_seconds": 1.923,
+      "log_sha256": "d88cb7e94fb97886feaa055f14a5432dc9dbb6c1127c55af589d254872aeb818",
+      "combined_unresolved": 2,
+      "references": 204095
+    },
+    "component_references": {
+      "status": "passed",
+      "elapsed_seconds": 6.477,
+      "references": 524947,
+      "counts": {
+        "resolved": 303527,
+        "null": 221420
+      }
+    },
+    "native_parity": {
+      "status": "passed",
+      "elapsed_seconds": 24.514,
+      "log_sha256": "e8e06f5a8662b0597a23f571ed5091174a115747d19f629544f33726802e008b",
+      "rotations": 24
+    },
+    "scene_conversion": {
+      "status": "passed",
+      "elapsed_seconds": 28.561,
+      "log_sha256": "01082add50ce6d15340cfe960f5a6c45780431a5979852042064bbffbd1154cf",
+      "scenes_requested": [
+        "GizmoBuildHomeMountain",
+        "MesaRaceOutpost"
+      ]
+    },
+    "godot_validation": {
+      "status": "passed",
+      "elapsed_seconds": 18.059,
+      "log_sha256": "aad3f3f4733e473a9e3e4e4727b4dc5d3dbc25cead29e0cfcc3c05132448f98b"
+    },
+    "export_android": {
+      "status": "passed",
+      "elapsed_seconds": 20.258,
+      "log_sha256": "144a00395ed9178342ab4014552023c91fe5e983a720dbd733d753c94191dab3"
+    },
+    "export_windows": {
+      "status": "passed",
+      "elapsed_seconds": 7.172,
+      "log_sha256": "d4f6a2968f76532d13f8bacb2476d6b254c651c3e42917f01d2254d22a48d59c"
+    },
+    "export_linux": {
+      "status": "passed",
+      "elapsed_seconds": 7.964,
+      "log_sha256": "340d113fef4e003c58d6676d763b01345a5c3fb06c3791bf6c767b18263da19e"
+    },
+    "linux_runtime": {
+      "status": "partial",
+      "elapsed_seconds": 1.895,
+      "log_sha256": "bea4ced190e525b63fd7c554339a17de64da1d6b90c5f29c1f00f1a0bc020705",
+      "reason": "Execution environment denies ptrace; empty trace is not evidence of offline behavior.",
+      "observed_internet_calls": null,
+      "network_trace": "blocked",
+      "runtime": "passed"
+    }
+  },
+  "exports": [
+    {
+      "file": "MythosSceneInspection.apk",
+      "bytes": 53837505,
+      "sha256": "cd7b97cbdbf117d606116fac4149d988259fc733ee08e4f1ec8a8e140278388a",
+      "scope": "Original-scene inspection; incomplete gameplay port.",
+      "internet_permission": false,
+      "debug_signature_verified": true
+    },
+    {
+      "file": "MythosSceneInspection.exe",
+      "bytes": 96959856,
+      "sha256": "6c4d953bfd45be18ed91c6f0101beaf7689870f7b9b9fd725d77ab09083b37fd",
+      "scope": "Original-scene inspection; incomplete gameplay port."
+    },
+    {
+      "file": "MythosSceneInspection.x86_64",
+      "bytes": 78393264,
+      "sha256": "8ad9ebd4dbb76795214a96af1a9314e1c1a993d62dccaef25d81b4449779d658",
+      "scope": "Original-scene inspection; incomplete gameplay port."
+    }
+  ],
+  "fidelity": {
+    "status": "blocked",
+    "reason": "Full gameplay, shader, animation, physics and VR equality remain unverified."
+  },
+  "native_checks": {
+    "gizmo_math": 425,
+    "grid_cases": 2471,
+    "rotations": 24,
+    "archive_files": 28,
+    "archive_voxels": 117235,
+    "native_reader_mismatches": 0,
+    "native_writer_evidence": "integration/native/evidence/archive-native-serialization.json"
+  },
+  "scene_validation": {
+    "archives": [
+      {
+        "checked": "native decoded local positions, cardinal rotations, prefab scale, type/PPtr mapping, incoming dye IDs",
+        "instances": 603,
+        "maximum_basis_error": 8.42936955791629e-08,
+        "prefabs": 22,
+        "source": "lobby12.uga"
+      }
+    ],
+    "engine": "4.3-stable (official)",
+    "failures": [],
+    "passed": true,
+    "scenes": [
+      {
+        "authored_gameobjects": 277,
+        "basis_max_error": 1.71936176229792e-06,
+        "bounds": {
+          "position": [
+            -1460.20129394531,
+            -1138.34008789062,
+            -1192.52795410156
+          ],
+          "size": [
+            2714.40454101562,
+            2276.6767578125,
+            2389.06103515625
+          ]
+        },
+        "name": "GizmoBuildHomeMountain",
+        "renderers_with_mesh": 233,
+        "scope": "saved hierarchy, transforms, activity flags, source vertex positions, triangle ordering, mesh/material PPtr slots",
+        "surface_bindings": 233,
+        "triangle_indices_checked": 79080,
+        "vertex_instance_values_checked": 25948
+      },
+      {
+        "authored_gameobjects": 234,
+        "basis_max_error": 4.76837158203125e-06,
+        "bounds": {
+          "position": [
+            -904.800903320312,
+            -758.893493652344,
+            -904.802124023438
+          ],
+          "size": [
+            1809.60302734375,
+            1517.78466796875,
+            1809.60302734375
+          ]
+        },
+        "name": "MesaRaceOutpost",
+        "renderers_with_mesh": 205,
+        "scope": "saved hierarchy, transforms, activity flags, source vertex positions, triangle ordering, mesh/material PPtr slots",
+        "surface_bindings": 205,
+        "triangle_indices_checked": 84525,
+        "vertex_instance_values_checked": 34104
+      },
+      {
+        "authored_gameobjects": 49,
+        "basis_max_error": 3.37174782316652e-07,
+        "bounds": {
+          "position": [
+            -4.93611764907837,
+            -1.59240424633026,
+            -3.11351680755615
+          ],
+          "size": [
+            9.90910816192627,
+            93.2624053955078,
+            11.3266592025757
+          ]
+        },
+        "name": "UGA_lobby12",
+        "renderers_with_mesh": 30,
+        "scope": "saved hierarchy, transforms, activity flags, source vertex positions, triangle ordering, mesh/material PPtr slots",
+        "surface_bindings": 30,
+        "triangle_indices_checked": 13386,
+        "vertex_instance_values_checked": 4593
+      }
+    ]
+  }
+}

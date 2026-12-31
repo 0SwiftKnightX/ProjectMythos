@@ -1,0 +1,5 @@
+config_version=5
+[application]
+config/name="Recovered Quirk Archive Codec"
+[rendering]
+renderer/rendering_method="gl_compatibility"
